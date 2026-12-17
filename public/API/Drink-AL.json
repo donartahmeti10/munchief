@@ -1,0 +1,113 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/drink1.webp",
+        "title": "PIJE TE LEHTA",
+        "price": "$1.00",
+        "content": "Aromat e kremit portokalli të përziera me Sprite® dhe sipër me krem pana.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/drink2.webp",
+        "title": "UJË NË SHISHE",
+        "price": "$0.50",
+        "content": "Aromat e kremit portokalli të përziera me Sprite® dhe sipër me krem pana.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/drink3.webp",
+        "title": "SODA KREM PORTOKALLI",
+        "price": "$1.50",
+        "content": "Aromat e kremit portokalli të përziera me Sprite® dhe sipër me krem pana.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/drink4.webp",
+        "title": "KOKRRA TË KUQE MJEDËR",
+        "price": "$1.50",
+        "content": "Aromat e kremit portokalli të përziera me Sprite® dhe sipër me krem pana.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/drink1.webp",
+        "title": "PIJE TE LEHTA",
+        "price": "$1.00",
+        "content": "Aromat e kremit portokalli të përziera me Sprite® dhe sipër me krem pana.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/drink2.webp",
+        "title": "UJË NË SHISHE",
+        "price": "$0.50",
+        "content": "Aromat e kremit portokalli të përziera me Sprite® dhe sipër me krem pana.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/drink3.webp",
+        "title": "SODA KREM PORTOKALLI",
+        "price": "$1.50",
+        "content": "Aromat e kremit portokalli të përziera me Sprite® dhe sipër me krem pana.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/drink4.webp",
+        "title": "KOKRRA TË KUQE MJEDËR",
+        "price": "$1.50",
+        "content": "Aromat e kremit portokalli të përziera me Sprite® dhe sipër me krem pana.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/drink1.webp",
+        "title": "PIJE TE LEHTA",
+        "price": "$1.00",
+        "content": "Aromat e kremit portokalli të përziera me Sprite® dhe sipër me krem pana.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/drink2.webp",
+        "title": "UJË NË SHISHE",
+        "price": "$0.50",
+        "content": "Aromat e kremit portokalli të përziera me Sprite® dhe sipër me krem pana.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/drink3.webp",
+        "title": "SODA KREM PORTOKALLI",
+        "price": "$1.50",
+        "content": "Aromat e kremit portokalli të përziera me Sprite® dhe sipër me krem pana.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/drink4.webp",
+        "title": "KOKRRA TË KUQE MJEDËR",
+        "price": "$1.50",
+        "content": "Aromat e kremit portokalli të përziera me Sprite® dhe sipër me krem pana.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      }
+    ]
+  }
+]

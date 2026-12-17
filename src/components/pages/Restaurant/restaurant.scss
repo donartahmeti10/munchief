@@ -1,0 +1,268 @@
+.rest-container {
+    padding: 5rem;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    h1 {
+      font-size: max(20px, 2vw);
+      margin-bottom: max(15px, 2vw);
+      color: #303030;
+      font-weight: 400;
+      text-transform: uppercase;
+    }
+    .btn{
+        margin-top: max(15px,1vw);
+    }
+    @media (max-width: 1080px) {
+      padding: 2rem;
+    }
+  
+    @media (max-width: 450px) {
+      padding: 2rem 0.5rem;
+    }
+    .react-tabs {
+      position: relative;
+      width: 100%;
+      z-index: 2;
+  
+      p.tabs-text {
+        @media (max-width: 900px) {
+          display: none;
+        }
+      }
+  
+      .react-tabs__tab-list {
+        z-index: 3;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        padding: 0 20%;
+        width: 100%;
+        align-items: center;
+        justify-content: space-around;
+        margin: auto;
+        @media (max-width: 1480px) {
+          padding: 0 12.5%;
+        }
+        @media (max-width:700px) {
+          padding: 0 7.5%;
+        }
+        .react-tabs__tab {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 1rem;
+          color: #fff;
+          min-width: 7.5rem;
+          padding: 1rem 1.5rem;
+          cursor: pointer;
+          svg {
+            font-size: max(18px, 2vw);
+          }
+          p {
+            font-size: max(15px, 1vw);
+  
+            @media (max-width: 770px) {
+              display: none;
+            }
+          }
+  
+          @media (max-width: 1400px) {
+            padding: 0.25rem;
+            min-width: 5rem;
+          }
+  
+          @media (max-width: 770px) {
+            min-width: 2.5rem;
+            padding: 0.5rem;
+          }
+        }
+  
+        .react-tabs__tab--selected {
+          border: 1px solid #fff;
+          position: relative;
+          background-color: var(--main-color);
+          border-radius: 5px;
+          color: #fff !important;
+        }
+      }
+      .tc {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        width: max(125px, 9vw);
+        padding: max(7px, 0.7vw);
+        border-radius: 5px;
+        border: 1.5px solid #c1c1c1;
+        color: #c6c6c6;
+        cursor:pointer;
+        overflow: wrap;
+        word-wrap: break-word;
+        white-space: nowrap;
+        // flex-basis:100%;
+        // flex-grow:1;
+        svg {
+          font-size: max(40px, 2.5vw);
+          margin-bottom: max(7px, 1vw);
+        }
+        p{
+            font-size: max(14px,1.1vw);
+        }
+      }
+    }
+    .card-menu{
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+      margin-top: max(20px,2.5vw);
+      .menu-item{
+        display: flex;
+        position: relative;
+        align-items: flex-end;
+        flex-wrap: wrap;
+        cursor: pointer;
+        margin: max(15px,1vw);
+        &:hover{
+          span svg{
+            animation: hvr-icon-wobble-horizontal 1s ease-in-out;
+            -webkit-animation: hvr-icon-wobble-horizontal 1s ease-in-out;
+          }
+        }
+        @media (max-width:1000px) {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+      .image1{
+      width: 100%;
+      height: 100%;
+      border-radius: 10px;
+      }
+      .shadow{
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        border-radius: 10px;
+        background: rgb(0, 0, 0);
+        background: linear-gradient(
+          0deg,
+          rgba(0, 0, 0, 1) 0%,
+          rgba(255, 255, 255, 0) 100%
+        );
+      }
+      .menu-details{
+        position: absolute;
+        z-index: 1;
+        margin: 0 max(30px,2vw) 5%;
+        h3{
+          font-size: max(15px,1.4vw);
+          font-weight: 300;
+          color: #fff;
+        }
+        p{
+          display: flex;
+          align-items: center;
+          font-size: max(13px,1vw);
+          font-weight: 500;
+          color: #fff;
+          margin: max(7px,.7vw) 0;
+          svg{
+            font-size: max(10px,.7vw);
+            color: #F15A29;
+          }
+        }
+        span{
+          display: flex;
+          align-items: center;
+          gap: 5px;
+          color: #fff;
+          font-weight: 300;
+          cursor: pointer;
+          &:hover{
+            color: var(--main-color);
+          }
+        }
+      }
+    }
+  }
+  
+  @media (max-width: 1355px) {
+    .rest-container {
+      .card-menu {
+        .menu-item {
+          display: flex;
+          position: relative;
+          flex-wrap: wrap;
+          margin: max(15px, 1vw);
+          width: calc(48% - 30px);
+          @media (max-width: 855px) {
+            width: calc(70% - 30px);
+          }
+          @media (max-width: 650px) {
+            width: calc(100% - 30px);
+          }
+        }
+      }
+    }
+  }
+
+
+  @-webkit-keyframes hvr-icon-wobble-horizontal {
+    16.65% {
+      -webkit-transform: translateX(6px);
+      transform: translateX(6px);
+    }
+    33.3% {
+      -webkit-transform: translateX(-5px);
+      transform: translateX(-5px);
+    }
+    49.95% {
+      -webkit-transform: translateX(4px);
+      transform: translateX(4px);
+    }
+    66.6% {
+      -webkit-transform: translateX(-2px);
+      transform: translateX(-2px);
+    }
+    83.25% {
+      -webkit-transform: translateX(1px);
+      transform: translateX(1px);
+    }
+    100% {
+      -webkit-transform: translateX(0);
+      transform: translateX(0);
+    }
+  }
+  @keyframes hvr-icon-wobble-horizontal {
+    16.65% {
+      -webkit-transform: translateX(6px);
+      transform: translateX(6px);
+    }
+    33.3% {
+      -webkit-transform: translateX(-5px);
+      transform: translateX(-5px);
+    }
+    49.95% {
+      -webkit-transform: translateX(4px);
+      transform: translateX(4px);
+    }
+    66.6% {
+      -webkit-transform: translateX(-2px);
+      transform: translateX(-2px);
+    }
+    83.25% {
+      -webkit-transform: translateX(1px);
+      transform: translateX(1px);
+    }
+    100% {
+      -webkit-transform: translateX(0);
+      transform: translateX(0);
+    }
+  }

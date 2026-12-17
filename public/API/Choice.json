@@ -1,0 +1,47 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Choice/fries1.webp",
+        "title": "French Fries",
+        "price": "+ $1.00"
+      },
+      {
+        "img": "/Images/Choice/fries2.webp",
+        "title": "Potato Fries",
+        "price": "+ $1.00"
+      },
+      {
+        "img": "/Images/Choice/fries3.webp",
+        "title": "Steak Fries",
+        "price": "+ $1.00"
+      },
+      {
+        "img": "/Images/Choice/fries4.webp",
+        "title": "Stack Fries",
+        "price": "+ $1.00"
+      },
+      {
+        "img": "/Images/Choice/fries5.webp",
+        "title": "Apples",
+        "price": "+ $1.00"
+      },
+      {
+        "img": "/Images/Choice/fries6.webp",
+        "title": "Kettle Chips",
+        "price": "+ $1.00"
+      },
+      {
+        "img": "/Images/Choice/fries7.webp",
+        "title": "Chilis",
+        "price": "+ $1.00"
+      },
+      {
+        "img": "/Images/Choice/fries8.webp",
+        "title": "Onion Rings",
+        "price": "+ $1.00"
+      }
+    ]
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/nuggets1.webp",
+        "title": "ROTE KNOCHENLOSE FLÜGEL",
+        "price": "$2.50",
+        "content": "Knusprige Hähnchenflügel ohne Knochen mit Ihrer Wahl an Sauce, serviert auf einem Bett aus Yukon-Kesselchips.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/nuggets2.webp",
+        "title": "SKORPIONFLÜGEL",
+        "price": "$3.00",
+        "content": "Knochenlose oder Knochenflügel in würziger Pfeffersauce geworfen und mit Whiskey-BBQ-Sauce beträufelt.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/nuggets3.webp",
+        "title": "GEFRIEDENE GURKENSCHNITZE",
+        "price": "$2.00",
+        "content": "Hausgemachte Guacamole, geräucherter Bauchspeck, Provolone, Essiggurken, Salat, Tomaten und Mayonnaise.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/nuggets4.webp",
+        "title": "BREZELBISSEN",
+        "price": "$2.00",
+        "content": "Knochenlose oder Knochenflügel in würziger Pfeffersauce geworfen und mit Whiskey-BBQ-Sauce beträufelt.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/nuggets1.webp",
+        "title": "ROTE KNOCHENLOSE FLÜGEL",
+        "price": "$2.50",
+        "content": "Knusprige Hähnchenflügel ohne Knochen mit Ihrer Wahl an Sauce, serviert auf einem Bett aus Yukon-Kesselchips.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/nuggets2.webp",
+        "title": "SKORPIONFLÜGEL",
+        "price": "$3.00",
+        "content": "Knochenlose oder Knochenflügel in würziger Pfeffersauce geworfen und mit Whiskey-BBQ-Sauce beträufelt.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/nuggets3.webp",
+        "title": "GEFRIEDENE GURKENSCHNITZE",
+        "price": "$2.00",
+        "content": "Hausgemachte Guacamole, geräucherter Bauchspeck, Provolone, Essiggurken, Salat, Tomaten und Mayonnaise.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/nuggets4.webp",
+        "title": "BREZELBISSEN",
+        "price": "$2.00",
+        "content": "Knochenlose oder Knochenflügel in würziger Pfeffersauce geworfen und mit Whiskey-BBQ-Sauce beträufelt.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      }
+    ]
+  }
+]

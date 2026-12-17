@@ -1,0 +1,279 @@
+[
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image1.webp",
+          "title": "Cäsar-Salat",
+          "price": "12$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image2.webp",
+          "title": "Wein-Steak",
+          "price": "15$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image3.webp",
+          "title": "Knoblauch-Pasta",
+          "price": "8$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image4.webp",
+          "title": "Großer Burger",
+          "price": "4$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image5.webp",
+          "title": "Quatro-Pizza",
+          "price": "7$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image6.webp",
+          "title": "Zitronen-Lachs",
+          "price": "10$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image7.webp",
+          "title": "Roter Käsekuchen",
+          "price": "5$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image8.webp",
+          "title": "Schokoladenkuchen",
+          "price": "5$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image1.webp",
+          "title": "Cäsar-Salat",
+          "price": "12$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image2.webp",
+          "title": "Wein-Steak",
+          "price": "15$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image3.webp",
+          "title": "Knoblauch-Pasta",
+          "price": "8$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image4.webp",
+          "title": "Großer Burger",
+          "price": "4$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image5.webp",
+          "title": "Quatro-Pizza",
+          "price": "7$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image6.webp",
+          "title": "Zitronen-Lachs",
+          "price": "10$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image7.webp",
+          "title": "Roter Käsekuchen",
+          "price": "5$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image8.webp",
+          "title": "Schokoladenkuchen",
+          "price": "5$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image1.webp",
+          "title": "Cäsar-Salat",
+          "price": "12$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image2.webp",
+          "title": "Wein-Steak",
+          "price": "15$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image3.webp",
+          "title": "Knoblauch-Pasta",
+          "price": "8$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image4.webp",
+          "title": "Großer Burger",
+          "price": "4$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image5.webp",
+          "title": "Quatro-Pizza",
+          "price": "7$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image6.webp",
+          "title": "Zitronen-Lachs",
+          "price": "10$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image7.webp",
+          "title": "Roter Käsekuchen",
+          "price": "5$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image8.webp",
+          "title": "Schokoladenkuchen",
+          "price": "5$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image1.webp",
+          "title": "Cäsar-Salat",
+          "price": "12$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image2.webp",
+          "title": "Wein-Steak",
+          "price": "15$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image3.webp",
+          "title": "Knoblauch-Pasta",
+          "price": "8$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image4.webp",
+          "title": "Großer Burger",
+          "price": "4$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image5.webp",
+          "title": "Quatro-Pizza",
+          "price": "7$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image6.webp",
+          "title": "Zitronen-Lachs",
+          "price": "10$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image7.webp",
+          "title": "Roter Käsekuchen",
+          "price": "5$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        },
+        {
+          "img": "/Images/Menu/image8.webp",
+          "title": "Schokoladenkuchen",
+          "price": "5$",
+          "served": "Serviert mit Pommes + Getränk",
+          "choice": "Wahlweise: Coke, Fanta, Sprite, Pommes auf XL upgraden, Whopper-Patty hinzufügen...",
+          "button": "Hinzufügen"
+        }
+      ]
+    }
+  ]
+  

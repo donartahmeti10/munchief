@@ -1,0 +1,764 @@
+.mobile-container {
+  position: relative;
+  margin-bottom: 10%;
+  @media (max-width:900px) {
+    margin-bottom: 5%;
+  }
+  @media (max-width:500px) {
+    margin-bottom: 0;
+  }
+  .img1 {
+    background-image: url("../../../assets/Mobile/halftone-sunburst-by-PhotoshopSupply.png");
+    background-size: cover;
+    clip-path: polygon(100% 9%, 100% 92%, 0 86%, 0 15%);
+    -webkit-clip-path: polygon(100% 9%, 100% 92%, 0 86%, 0 15%);
+    padding: 16rem 0;
+    background-color: #f76b3d;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    @media (max-width: 1350px) {
+      padding: 12.5rem;
+    }
+    @media (max-width: 1100px) {
+      padding: 10rem;
+    }
+  }
+  .wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .left-mobile {
+    width: 30%;
+    // position: relative;
+    .img1-mb {
+      content: url("../../../assets/Mobile/phone-img1.png");
+      position: absolute;
+      width: max(150px, 16vw);
+      top: 2%;
+      left: 5%;
+      z-index: 3;
+      @media (max-width: 1550px) {
+        top: 10%;
+      }
+    }
+    .phone{
+      position: absolute;
+      top: -5%;
+      left: 5%;
+      z-index: 2;
+      width: max(150px,19vw);
+      height: max(200px,33vw);
+      border: 4px solid #232323;
+      background-color: #fff;
+      border-radius: 30px;
+      padding: 2%;
+      @media (max-width:1200px) {
+        padding: 19px;
+      }
+      h3{
+        font-size: max(15px,1.5vw);
+        margin: max(10px,1.5vw) 0;
+      }
+      .top-phone{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        cursor: pointer;
+        svg{
+          font-size: max(15px,2vw);
+          transition: .2s ease-in-out;
+          &:hover{
+            color: var(--main-color);
+            transition: .2s ease-in-out;
+          }
+        }
+      }
+      .image-phone{
+        width: max(30px,2.5vw);
+        height: max(30px,2.5vw);
+        background-color: var(--second-color);
+        border-radius: max(10px,.7vw);
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        transition: .2s ease-in-out;
+        &:hover{
+          background-color: var(--main-color);
+          transition: .2s ease-in-out;
+        }
+        .img-phone{
+          content: url('../../../assets/Mobile/XMLID_1400_.png');
+          width: max(20px,1.3vw);
+        }
+      }
+      .middle-phone{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: max(5px,.7vw);
+        .email-container{
+          display: flex;
+          align-items: flex-start;
+          justify-content: center;
+          margin:0;
+          background: #fff;
+          width:80%;
+          border-radius: max(7px, .7vw);
+          box-shadow: rgba(17, 17, 26, 0.1) 0px 4px 16px, rgba(17, 17, 26, 0.05) 0px 8px 32px;
+          @media (max-width:850px) {
+            width: 100%;
+          }
+      }
+      span{
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: max(12.5px, 1.15vw);
+          margin:0 max(5px, 0.35vw) 0 max(2vw, 15px);
+          color: #ddd;
+      }
+      input{
+          border:0;
+          background: none;
+          flex: 1;
+          height: max(30px, 2.5vw);
+          font-size: max(10px, 0.8vw);
+          margin-left: max(10px,1vw);
+          &::placeholder{
+              color:#707070;
+          }
+          &:focus{
+              outline: none;
+          }
+      }
+      .search-food{
+        width: max(30px,2.5vw);
+        height: max(30px,2.5vw);
+        background-color: var(--second-color);
+        border-radius: max(10px,.7vw);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: .2s ease-in-out;
+        &:hover svg{
+          color: #333;
+          transition: .2s ease-in-out;
+        }
+        svg{
+          font-size: max(13px,1.5vw);
+          color: #fff;
+        }
+      }
+      }
+      .boxes-phone{
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: max(5px,.8vw);
+        margin-top: max(15px,2vw);
+        .box-phone-left{
+          position: relative;
+          width: max(50px,4.3vw);
+          height: max(20px,2vw);
+          box-shadow: rgba(17, 17, 26, 0.1) 0px 4px 16px, rgba(17, 17, 26, 0.05) 0px 8px 32px;
+          display: flex;
+          align-items: center;
+          gap: 5px;
+          border-radius: 5px;
+          padding: 5px;
+          cursor: pointer;
+          transition: .2s ease-in-out;
+          &:hover{
+            background-color: #F4CC06;
+            transition: .2s ease-in-out;
+          }
+          p{
+            font-size: max(7px,1vw);
+          }
+        }
+        .icon-phone1{
+          content: url('../../../assets/Mobile/XMLID_934_.png');
+          width: max(13px,1.4vw);
+        }
+        .icon-phone2{
+          content: url('../../../assets/Mobile/apple-vegan-svgrepo-com.png');
+          width: max(13px,1.4vw);
+        }
+        .icon-phone3{
+          content: url('../../../assets/Mobile/salad-svgrepo-com.png');
+          width: max(13px,1.4vw);
+        }
+      }
+     .big-boxes{
+      display: flex;
+      align-items: center;
+      gap: max(5px,1vw);
+      margin-top: max(20px,2vw);
+      .big-box1{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        text-align: center;
+        width: max(70px,7vw);
+        height: max(60px,7.5vw);
+        padding: 5px ;
+        box-shadow: rgba(17, 17, 26, 0.1) 0px 4px 16px, rgba(17, 17, 26, 0.05) 0px 8px 32px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: .2s ease-in-out;
+        &:hover{
+          background-color: var(--second-color);
+          color: #fff;
+          transition: .2s ease-in-out;
+        }
+        h4{
+          font-size: max(8px,.8vw);
+          font-weight: 400;
+        }
+        small{
+          font-size: max(7px,.6vw);
+          font-weight: 300;
+          @media (max-width:750px) {
+            display: none;
+          }
+        }
+        .hamburger{
+          content: url('../../../assets/Mobile/Tofu-Burger.png');
+          width: max(20px,5vw);
+        }
+        .pizza{
+          content: url('../../../assets/Mobile/2-20221_pizza-png-image-pizza-seafood-png-top-view.png');
+          width: max(20px,3.5vw);
+        }
+      }
+     }
+     .last-row{
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: max(30px,2vw); 
+      svg{
+        font-size: max(10px,1.5vw);
+        color: #C4C4C4;
+        cursor: pointer;
+        transition: .2s ease-in;
+        &:hover{
+          transition: .2s ease-in;
+          color: var(--main-color);
+        }
+      }
+     }
+    }
+  }
+  .middle-mobile {
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 30%;
+    margin-left: 10%;
+    @media (max-width:1000px) {
+      margin-left: 0;
+    }
+    h3 {
+      font-size: max(15px, 1.5vw);
+      color: #fff;
+      font-weight: 500;
+    }
+    .middle-container {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: max(10px, 0.7vw);
+      margin: max(15px, 1.5vw) 0;
+    }
+    .image-mobile {
+      width: max(40px, 3vw);
+      height: max(40px, 3vw);
+      content: url("../../../assets/Mobile/pexels-pixabay-532220.png");
+    }
+    .image-mobile1 {
+      width: max(40px, 3vw);
+      height: max(40px, 3vw);
+      content: url("../../../assets/Mobile/pexels-maksim-goncharenok-4348798.png");
+    }
+    .image-mobile2 {
+      width: max(40px, 3vw);
+      height: max(40px, 3vw);
+      content: url("../../../assets/Mobile/pexels-spencer-selover-428321.png");
+    }
+    .image-mobile3 {
+      width: max(40px, 3vw);
+      height: max(40px, 3vw);
+      content: url("../../../assets/Mobile/pexels-spencer-selover-775358.png");
+    }
+    .image-mobile4 {
+      width: max(40px, 3vw);
+      height: max(40px, 3vw);
+      background-color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+        &:hover svg{
+          rotate: 0deg;
+          transition: 0.3s ease-in-out;
+        }
+      svg {
+        font-size: max(13px, 1.3vw);
+        rotate: -40deg;
+        transition: 0.3s ease-in-out;
+        
+      }
+    }
+    .apps {
+      display: flex;
+      align-items: center;
+      gap: max(15px, 1.5vw);
+    }
+    .box-app {
+      display: flex;
+      align-items: center;
+      gap: max(4px, 0.5vw);
+      width: max(70px, 10vw);
+      width: fit-content;
+      padding: 5px;
+      height: max(35px, 2.5vw);
+      background-color: #fff;
+      border-radius: 5px;
+      .text{
+        margin: 0;
+        gap: 0;
+      }
+      svg {
+        font-size: max(15px, 1.5vw);
+      }
+      p {
+        font-size: max(7px, 0.5vw);
+        font-weight: 500;
+      }
+      small {
+        font-size: max(7px, 0.6vw);
+        font-weight: 500;
+      }
+    }
+  }
+  .right-mobile {
+    width: 25%;
+    svg {
+      color: #f15a29;
+      font-size: max(13px, 0.8vw);
+    }
+    .shadow-mobile {
+      content: url("../../../assets/Mobile/Ellipse\ 436.png");
+      width: max(30px, 7vw);
+      position: absolute;
+      top: 0;
+      right: 7.5%;
+    }
+    .pizza-images {
+      content: url("../../../assets/Mobile/pngwing.com\ \(6\).png");
+      width: max(30px, 8vw);
+      position: absolute;
+      top: 0;
+      right: 7%;
+      -webkit-animation: jello-horizontal 1.5s infinite both;
+	        animation: jello-horizontal 1.5s infinite both;
+    }
+    .google-play {
+      width: max(90px, 7.5vw);
+      height: max(120px, 12vw);
+      background-color: #fff;
+      position: absolute;
+      bottom: 7%;
+      border-top-left-radius: 55px;
+      border-top-right-radius: 55px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: max(15px, 1vw);
+      right: 17%;
+      @media (max-width: 1350px) {
+        right: 18%;
+      }
+      .icon-mobile {
+        content: url("../../../assets/Mobile/Group\ 12808.png");
+        width: max(20px, 2vw);
+      }
+    }
+    .app-store {
+      width: max(90px, 7.5vw);
+      height: max(120px, 12vw);
+      background-color: #fff;
+      position: absolute;
+      bottom: 7%;
+      right: 7.5%;
+      border-top-left-radius: 55px;
+      border-top-right-radius: 55px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: max(15px, 1vw);
+      @media (max-width: 900px) {
+        right: 5%;
+      }
+      .icon-mobile1 {
+        content: url("../../../assets/Mobile/apple-ios-app-store-seeklogo.com.png");
+        width: max(20px, 2vw);
+      }
+    }
+  }
+}
+
+@media (max-width:1597px) {
+  .mobile-container .left-mobile{
+    .phone{
+      height: 36vw;
+      .boxes-phone{
+       .box-phone-left{
+        width: 6vw;
+        height: 2vw;
+       }
+      }
+    }
+  }
+}
+
+@media (max-width:1100px) {
+  .mobile-container .left-mobile{
+    .phone{
+      width: 21vw;
+      height: 36vw;
+    }
+  }
+}
+@media (max-width:1000px) {
+  .mobile-container .left-mobile{
+    .phone{
+      .boxes-phone{
+       .box-phone-left{
+        width: max(50px,7vw);
+        height: max(20px,2.3vw);
+       }
+      }
+    }
+  }
+}
+@media (max-width:935px) {
+  .mobile-container .left-mobile{
+    .phone{
+      width: 21vw;
+      height: 40vw;
+    }
+  }
+}
+@media (max-width:850px) {
+  .mobile-container {
+    // overflow: hidden;
+    .img1 {
+      padding: 40%;
+    }
+    .left-mobile{
+      .phone{
+        width: 25%;
+        height: max(340px,41vw);
+        left:35%;
+        top: -15%;
+        @media (max-width:775px) {
+          top: -17%;
+        }
+      }
+    }
+    .right-mobile {
+      width: 40%;
+      .google-play {
+        right: 55%; 
+        bottom: 10%;
+      }
+      .app-store {
+        right: 40%;
+        bottom: 10%;
+        @media (max-width: 650px) {
+          right: 22%;
+        }
+      }
+      .pizza-images {
+        display: none;
+      }
+      .shadow-mobile {
+        display: none;
+      }
+    }
+    .middle-mobile {
+      width: 50%;
+      // right: 0;
+      left: 35%;
+      top: 40%;
+    }
+
+  }
+}
+@media (max-width:750px) {
+  .mobile-container {
+    .img1 {
+      padding: 50%;
+    }
+    .left-mobile{
+      .phone{
+        width: max(200px,25vw);
+        height: max(340px,41vw);
+        left:35%;
+        top: -10%;
+        .middle-phone{
+          .search-food{
+            display: none;
+          }
+        }
+      }
+    }
+    .right-mobile {
+      width: 40%;
+      .google-play {
+        right: 55%; 
+        bottom: 10%;
+      }
+      .app-store {
+        right: 40%;
+        bottom: 10%;
+      }
+    }
+    .middle-mobile {
+      width: 50%;
+      // right: 0;
+      left: 35%;
+      top: 45%;
+    }
+  }
+}
+@media (max-width:650px) {
+  .mobile-container {
+    overflow: hidden;
+    .img1 {
+      padding: 60%;
+    }
+    .left-mobile{
+      .phone{
+        left:35%;
+        top: 0%;
+      }
+    }
+    .right-mobile {
+      width: 40%;
+      .google-play {
+        right: 52%; 
+        bottom: 10%;
+      }
+      .app-store {
+        right: 35%;
+        bottom: 10%;
+      }
+    }
+    .middle-mobile {
+      top: 50%;
+    }
+  }
+}
+@media (max-width:650px) {
+  .mobile-container {
+    overflow: hidden;
+    .img1 {
+      padding: 70%;
+    }
+    .left-mobile{
+      .phone{
+        left:35%;
+        top: 0%;
+      }
+    }
+    .right-mobile {
+      width: 40%;
+      .google-play {
+        right: 52%; 
+        bottom: 10%;
+      }
+      .app-store {
+        right: 35%;
+        bottom: 10%;
+        @media (max-width:560px) {
+          right: 32%;
+        }
+      }
+    }
+    .middle-mobile {
+      top: 50%;
+    }
+  }
+}
+@media (max-width:500px) {
+  .mobile-container {
+    .img1 {
+      padding: 80%;
+    }
+    .right-mobile {
+      width: 40%;
+      .google-play {
+        right: 48%; 
+        bottom: 10%;
+      }
+      .app-store {
+        right: 23%;
+        bottom: 10%;
+      }
+    }
+    .middle-mobile {
+      top: 50%;
+      @media (max-width:480px) {
+        top: 47%;
+      }
+    }
+  }
+}
+@media (max-width:460px) {
+  .mobile-container {
+    overflow: hidden;
+    .img1 {
+      padding: 100%;
+    }
+  }
+}
+@media (max-width:400px) {
+  .mobile-container {
+    .img1 {
+      padding: 110%;
+    }
+    .left-mobile .phone{
+      left: 25%;
+      @media (max-width:350px) {
+        left: 20%;
+      }
+    }
+    .right-mobile {
+      width: 40%;
+      .google-play {
+        right: 55%; 
+        bottom: 10%;
+      }
+      .app-store {
+        right: 26%;
+        bottom: 10%;
+      }
+    }
+    .middle-mobile {
+      top: 50%;
+      left: 25%;
+      @media (max-width:480px) {
+        top: 47%;
+      }
+      .apps{
+        display: none;
+      }
+    }
+  }
+}
+@media (max-width:335px) {
+  .mobile-container {
+    .img1 {
+      padding: 120%;
+    }
+    .left-mobile .phone{
+      left: 25%;
+      @media (max-width:350px) {
+        left: 20%;
+      }
+    }
+    .right-mobile {
+      width: 40%;
+      .google-play {
+        right: 55%; 
+        bottom: 10%;
+      }
+      .app-store {
+        right: 26%;
+        bottom: 10%;
+        @media (max-width:320px) {
+          right: 23%;
+        }
+      }
+    }
+    .middle-mobile {
+      top: 50%;
+      left: 25%;
+    }
+  }
+}
+
+@-webkit-keyframes jello-horizontal {
+  0% {
+    -webkit-transform: scale3d(1, 1, 1);
+            transform: scale3d(1, 1, 1);
+  }
+  30% {
+    -webkit-transform: scale3d(1.25, 0.75, 1);
+            transform: scale3d(1.25, 0.75, 1);
+  }
+  40% {
+    -webkit-transform: scale3d(0.75, 1.25, 1);
+            transform: scale3d(0.75, 1.25, 1);
+  }
+  50% {
+    -webkit-transform: scale3d(1.15, 0.85, 1);
+            transform: scale3d(1.15, 0.85, 1);
+  }
+  65% {
+    -webkit-transform: scale3d(0.95, 1.05, 1);
+            transform: scale3d(0.95, 1.05, 1);
+  }
+  75% {
+    -webkit-transform: scale3d(1.05, 0.95, 1);
+            transform: scale3d(1.05, 0.95, 1);
+  }
+  100% {
+    -webkit-transform: scale3d(1, 1, 1);
+            transform: scale3d(1, 1, 1);
+  }
+}
+@keyframes jello-horizontal {
+  0% {
+    -webkit-transform: scale3d(1, 1, 1);
+            transform: scale3d(1, 1, 1);
+  }
+  30% {
+    -webkit-transform: scale3d(1.25, 0.75, 1);
+            transform: scale3d(1.25, 0.75, 1);
+  }
+  40% {
+    -webkit-transform: scale3d(0.75, 1.25, 1);
+            transform: scale3d(0.75, 1.25, 1);
+  }
+  50% {
+    -webkit-transform: scale3d(1.15, 0.85, 1);
+            transform: scale3d(1.15, 0.85, 1);
+  }
+  65% {
+    -webkit-transform: scale3d(0.95, 1.05, 1);
+            transform: scale3d(0.95, 1.05, 1);
+  }
+  75% {
+    -webkit-transform: scale3d(1.05, 0.95, 1);
+            transform: scale3d(1.05, 0.95, 1);
+  }
+  100% {
+    -webkit-transform: scale3d(1, 1, 1);
+            transform: scale3d(1, 1, 1);
+  }
+}

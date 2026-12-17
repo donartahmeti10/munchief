@@ -1,0 +1,113 @@
+[
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/burger1.webp",
+          "title": "HAMBURGERI CALIFORNIA",
+          "price": "$3.50",
+          "content": "Sos i bërë në shtëpi, proshutë e tymosur me drurë, gjalpë e bërë në zjarr të drurit, Provolone, turshi, lakër, domate dhe majonezë.",
+          "button": "Shto në Shportë",
+          "button2": "SHTO EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/burger2.webp",
+          "title": "E ZEZA DHE BLU",
+          "price": "$3.00",
+          "content": "Kërpudha të pjekura dhe të zezë, qepë të karamelizuara, salcë krem djathi.",
+          "button": "Shto në Shportë",
+          "button2": "SHTO EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/burger3.webp",
+          "title": "HAMBURGERI ME PULË",
+          "price": "$2.50",
+          "content": "Sos i bërë në shtëpi, proshutë e tymosur me drurë, gjalpë e bërë në zjarr të drurit, Provolone, turshi, lakër, domate dhe majonezë.",
+          "button": "Shto në Shportë",
+          "button2": "SHTO EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/burger4.webp",
+          "title": "HAMBURGERI VEGAN",
+          "price": "$3.50",
+          "content": "Petë perimesh me drithëra dhe qiqra të lashta me salsa shtëpiake, copa avokado dhe lakër.",
+          "button": "Shto në Shportë",
+          "button2": "SHTO EXTRA"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/burger1.webp",
+          "title": "HAMBURGERI CALIFORNIA",
+          "price": "$3.50",
+          "content": "Sos i bërë në shtëpi, proshutë e tymosur me drurë, gjalpë e bërë në zjarr të drurit, Provolone, turshi, lakër, domate dhe majonezë.",
+          "button": "Shto në Shportë",
+          "button2": "SHTO EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/burger2.webp",
+          "title": "E ZEZA DHE BLU",
+          "price": "$3.00",
+          "content": "Kërpudha të pjekura dhe të zezë, qepë të karamelizuara, salcë krem djathi.",
+          "button": "Shto në Shportë",
+          "button2": "SHTO EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/burger3.webp",
+          "title": "HAMBURGERI ME PULË",
+          "price": "$2.50",
+          "content": "Sos i bërë në shtëpi,proshutë e tymosur me drurë, gjalpë e bërë në zjarr të drurit, Provolone, turshi, lakër, domate dhe majonezë.",
+          "button": "Shto në Shportë",
+          "button2": "SHTO EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/burger4.webp",
+          "title": "HAMBURGERI VEGAN",
+          "price": "$3.50",
+          "content": "Petë perimesh me drithëra dhe qiqra të lashta me salsa shtëpiake, copa avokado dhe lakër.",
+          "button": "Shto në Shportë",
+          "button2": "SHTO EXTRA"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/burger1.webp",
+          "title": "HAMBURGERI CALIFORNIA",
+          "price": "$3.50",
+          "content": "Sos i bërë në shtëpi, proshutë e tymosur me drurë, gjalpë e bërë në zjarr të drurit, Provolone, turshi, lakër, domate dhe majonezë.",
+          "button": "Shto në Shportë",
+          "button2": "SHTO EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/burger2.webp",
+          "title": "E ZEZA DHE BLU",
+          "price": "$3.00",
+          "content": "Kërpudha të pjekura dhe të zezë, qepë të karamelizuara, salcë krem djathi.",
+          "button": "Shto në Shportë",
+          "button2": "SHTO EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/burger3.webp",
+          "title": "HAMBURGERI ME PULË",
+          "price": "$2.50",
+          "content": "Sos i bërë në shtëpi, proshutë e tymosur me drurë, gjalpë e bërë në zjarr të drurit, Provolone, turshi, lakër, domate dhe majonezë.",
+          "button": "Shto në Shportë",
+          "button2": "SHTO EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/burger4.webp",
+          "title": "HAMBURGERI VEGAN",
+          "price": "$3.50",
+          "content": "Petë perimesh me drithëra dhe qiqra të lashta me salsa shtëpiakei, copa avokado dhe lakër.",
+          "button": "Shto në Shportë",
+          "button2": "SHTO EXTRA"
+        }
+      ]
+    }
+  ]

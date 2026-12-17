@@ -1,0 +1,215 @@
+nav {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 20;
+  padding: max(13px,.7vw) max(30px,5vw);
+  .box {
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+  }
+  
+  .nav-logo {
+    content: url("../../../assets/Find/Ellipse\ 245.png");
+    width: max(25px, 2vw);
+    margin-right: 5px;
+  }
+  
+  .nav-logo1 {
+    content: url("../../../assets/Find/Group\ 12526.png");
+    width: max(18px, 1.6vw);
+    margin-right: 5px; 
+    z-index: 2;
+    display: block;
+    animation: shake 1s infinite;
+  }
+  
+  .munchief {
+    position: relative;
+    font-size: max(20px, 2.5vw);
+    font-weight: 400;
+    color: #fff;
+    &:hover {
+      color: var(--main-color);
+    }
+  }
+  
+  .nav-logo,
+  .nav-logo1 {
+    position: absolute;
+    top: 45%;
+    left: -19px;
+    z-index: 1;
+    transform: translateY(-50%);
+  }
+  
+  .nav-logo1 {
+    top: 0;
+    left: -16px;
+  }
+  
+  .icon-navbar {
+    display: flex;
+    align-items: center;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: max(15px, 1.5vw);
+  }
+  .nav2-link {
+    font-size: max(13px, 1vw);
+    padding: max(15px, 1vw) max(10px, 0.8vw);
+    display: flex;
+    align-items: center;
+    color: #fff;
+    gap: max(6px, 0.6vw);
+    svg {
+      font-size: max(15px, 1vw);
+    }
+  }
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: max(13px, 1.5vw);
+    .nav-icoon {
+      display: flex;
+      align-items: center;
+      gap: max(15px, 1vw);
+      font-size: max(15px, 1.3vw);
+      margin-right: max(10px, 1vw);
+      cursor: pointer;
+     .search{
+      margin-top: 7px;
+     }
+      .shoping-cart{
+        &:hover {
+          .shop-container{
+            display: flex;
+          }
+        }
+      }
+    
+      svg {
+        color: #fff;
+      }
+
+
+    }
+    .first-button {
+      color: #fff;
+      font-size: max(13px, 1vw);
+    }
+    .btn {
+      color: #fff;
+      font-weight: 400;
+      font-size: max(13px, 1vw);
+    }
+  }
+  .menu-button {
+    display: none;
+    color: #fff;
+    background: none;
+    border: none;
+    font-size: max(20px, 3vw);
+    cursor: pointer;
+  }
+  .mobile-nav {
+    display: flex;
+  }
+}
+
+.nav-scroll {
+  background-color: #fff;
+  box-shadow: rgba(50, 50, 93, 0.1) 0px 3px 6px -2px,
+    rgba(0, 0, 0, 0.1) 0px 2px 5px -3px;
+   .box .munchief {
+      color: #222;
+    }
+  .nav2-link {
+    color: #222;
+  }
+  .box {
+    svg {
+      color: #222;
+    }
+  }
+  .nav-right {
+    svg {
+      color: #222;
+    }
+    .nav-icoon svg{
+      color: #222;
+    }
+    .first-button {
+      color: #222;
+    }
+  }
+  .menu-button{
+    color: #222;
+  }
+}
+
+@media (max-width: 1024px) {
+  nav {
+    .nav-scroll {
+      background-color: none;
+    }
+    .menu-button {
+      display: flex;
+    }
+    .border {
+      display: none;
+    }
+    .icon-navbar {
+      display: none;
+    }
+    .nav-links {
+      display: none;
+    }
+    .nav-right {
+      display: none;
+    }
+  }
+}
+
+
+
+
+@media (max-width:430px) {
+  nav .box .nav-logo{
+    right: 92%;
+  }
+  nav .box .nav-logo1{
+    right: 92.4%;
+  }
+}
+
+@media (max-width:370px) {
+  nav .box .nav-logo{
+    right: 91%;
+  }
+  nav .box .nav-logo1{
+    right: 91.5%;
+  }
+}
+@media (max-width:320px) {
+  nav .box .nav-logo{
+    right: 90%;
+  }
+  nav .box .nav-logo1{
+    right: 90.5%;
+  }
+}
+@keyframes shake {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(-10deg); }
+  50% { transform: rotate(10deg); }
+  75% { transform: rotate(-10deg); }
+  100% { transform: rotate(0deg); }
+}
+ 

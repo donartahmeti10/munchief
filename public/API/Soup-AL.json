@@ -1,0 +1,113 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/salad1.webp",
+        "title": "AVO-COBB-O",
+        "price": "$4.00",
+        "content": "Gjoks pule i pjekur në zjarr, speca të skuqur në tymë, copa djathi Bleu, vezë të ziera shum, domate.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/salad2.webp",
+        "title": "SALLATË SHTËPIE",
+        "price": "$3.50",
+        "content": "Pulë, speca zile, fasule dhe erëza autentike. Mbushur me çedar dhe salcë kosi.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/salad3.webp",
+        "title": "PULË KROKANTE",
+        "price": "$3.50",
+        "content": "File e pulës, vezë të ziera shum, proshutë e tymosur me drurë, domate dhe thërrime buke.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/salad4.webp",
+        "title": "TORTILLA PULË",
+        "price": "$3.00",
+        "content": "Pulë, speca zile, fasule dhe erëza autentike. Mbushur me çedar dhe salcë kosi.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/salad1.webp",
+        "title": "AVO-COBB-O",
+        "price": "$4.00",
+        "content": "Gjoks pule i pjekur në zjarr, speca të skuqur në tymë, copa djathi Bleu, vezë të ziera shum, domate.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/salad2.webp",
+        "title": "SALLATË SHTËPIE",
+        "price": "$3.50",
+        "content": "Pulë, speca zile, fasule dhe erëza autentike. Mbushur me çedar dhe salcë kosi.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/salad3.webp",
+        "title": "PULË KROKANTE",
+        "price": "$3.50",
+        "content": "File e pulës, vezë të ziera shum, proshutë e tymosur me drurë, domate dhe thërrime buke.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/salad4.webp",
+        "title": "TORTILLA PULË",
+        "price": "$3.00",
+        "content": "Pulë, speca zile, fasule dhe erëza autentike. Mbushur me çedar dhe salcë kosi.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/salad1.webp",
+        "title": "AVO-COBB-O",
+        "price": "$4.00",
+        "content": "Gjoks pule i pjekur në zjarr, speca të skuqur në tymë, copa djathi Bleu, vezë të ziera shum, domate.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/salad2.webp",
+        "title": "SALLATË SHTËPIE",
+        "price": "$3.50",
+        "content": "Pulë, speca zile, fasule dhe erëza autentike. Mbushur me çedar dhe salcë kosi.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/salad3.webp",
+        "title": "PULË KROKANTE",
+        "price": "$3.50",
+        "content": "File e pulës, vezë të ziera shum, proshutë e tymosur me drurë, domate dhe thërrime buke.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/salad4.webp",
+        "title": "TORTILLA PULË",
+        "price": "$3.00",
+        "content": "Pulë, speca zile, fasule dhe erëza autentike. Mbushur me çedar dhe salcë kosi.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      }
+    ]
+  }
+]

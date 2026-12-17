@@ -1,0 +1,114 @@
+[
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/drink1.webp",
+          "title": "SOFT DRINKS",
+          "price": "$1.00",
+          "content": "Orange Cream flavors mixed with Sprite® and topped with whipped cream.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/drink2.webp",
+          "title": "BOTTLED WATER",
+          "price": "$0.50",
+          "content": "Orange Cream flavors mixed with Sprite® and topped with whipped cream.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/drink3.webp",
+          "title": "ORANGE CREAM SODA",
+          "price": "$1.50",
+          "content": "Orange Cream flavors mixed with Sprite® and topped with whipped cream.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/drink4.webp",
+          "title": "BERRY RASPBERRY",
+          "price": "$1.50",
+          "content": "Orange Cream flavors mixed with Sprite®and topped with whipped cream..",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/drink1.webp",
+          "title": "SOFT DRINKS",
+          "price": "$1.00",
+          "content": "Orange Cream flavors mixed with Sprite® and topped with whipped cream.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/drink2.webp",
+          "title": "BOTTLED WATER",
+          "price": "$0.50",
+          "content": "Orange Cream flavors mixed with Sprite® and topped with whipped cream.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/drink3.webp",
+          "title": "ORANGE CREAM SODA",
+          "price": "$1.50",
+          "content": "Orange Cream flavors mixed with Sprite® and topped with whipped cream.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/drink4.webp",
+          "title": "BERRY RASPBERRY",
+          "price": "$1.50",
+          "content": "Orange Cream flavors mixed with Sprite®and topped with whipped cream..",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/drink1.webp",
+          "title": "SOFT DRINKS",
+          "price": "$1.00",
+          "content": "Orange Cream flavors mixed with Sprite® and topped with whipped cream.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/drink2.webp",
+          "title": "BOTTLED WATER",
+          "price": "$0.50",
+          "content": "Orange Cream flavors mixed with Sprite® and topped with whipped cream.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/drink3.webp",
+          "title": "ORANGE CREAM SODA",
+          "price": "$1.50",
+          "content": "Orange Cream flavors mixed with Sprite® and topped with whipped cream.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/drink4.webp",
+          "title": "BERRY RASPBERRY",
+          "price": "$1.50",
+          "content": "Orange Cream flavors mixed with Sprite®and topped with whipped cream..",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        }
+      ]
+    }
+  ]
+  

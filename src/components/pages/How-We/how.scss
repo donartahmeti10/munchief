@@ -1,0 +1,123 @@
+.how-container {
+  position: relative;
+  padding: 0 5%;
+  margin-bottom: 5%;
+  h1 {
+    font-size: max(20px, 2vw);
+    margin-bottom: max(40px, 5vw);
+    color: #303030;
+    font-weight: 400;
+    text-transform: uppercase;
+    text-align: center;
+  }
+  .how {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    @media (max-width:770px) {
+      display: flex;
+      gap: max(30px,2vw);
+    }
+  }
+  .box-how1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .image-container1 {
+    width: max(130px, 10vw);
+    height: max(130px, 10vw);
+    background-color: #ffd0c2;
+    border-radius: 50%;
+    border: 3px solid #ff825e;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .img-1 {
+      content: url("../../../assets/How-we/group1.png");
+      width: max(30px, 3vw);
+      z-index: 1;
+    }
+    .shadow-how {
+      content: url("../../../assets/How-we/halftone-sunburst-by-PhotoshopSupply.png");
+      position: absolute;
+      width: max(130px, 10vw);
+    }
+  }
+  p {
+    font-size: max(15px, 1.2vw);
+    color: #303030;
+    margin-top: max(15px, 1.5vw);
+    text-transform: uppercase;
+    width: 70%;
+    text-align: center;
+  }
+  .image-container2 {
+    width: max(130px, 10vw);
+    height: max(130px, 10vw);
+    background-color: #ff6f0c;
+    border-radius: 50%;
+    border: 3px solid #a54400;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .img-2 {
+      content: url("../../../assets/How-we/group2.png");
+      width: max(50px, 6vw);
+      z-index: 1;
+    }
+    .shadow-how {
+      content: url("../../../assets/How-we/halftone-sunburst-by-PhotoshopSupply.png");
+      position: absolute;
+      width: max(130px, 10vw);
+    }
+  }
+  .image-container3 {
+    width: max(130px, 10vw);
+    height: max(130px, 10vw);
+    background-color: #9A97D9;
+    border-radius: 50%;
+    border: 3px solid #837FD4;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .img-3 {
+      content: url("../../../assets/How-we/group3.png");
+      width: max(50px, 6vw);
+      z-index: 1;
+    }
+    .shadow-how {
+      content: url("../../../assets/How-we/halftone-sunburst-by-PhotoshopSupply.png");
+      position: absolute;
+      width: max(130px, 10vw);
+    }
+  }
+  .image-container4 {
+    width: max(130px, 10vw);
+    height: max(130px, 10vw);
+    background-color:#818B44;
+    border-radius: 50%;
+    border: 3px solid #677223;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .img-4 {
+      content: url("../../../assets/How-we/group4.png");
+      width: max(50px, 6vw);
+      z-index: 1;
+    }
+    .shadow-how {
+      content: url("../../../assets/How-we/halftone-sunburst-by-PhotoshopSupply.png");
+      position: absolute;
+      width: max(130px, 10vw);
+    }
+  }
+}
+
+

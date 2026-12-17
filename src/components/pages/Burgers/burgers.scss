@@ -1,0 +1,353 @@
+.burgers-container {
+  position: relative;
+  padding: 2.5% 0;
+  border: 1px solid #e6e6e6;
+  overflow: hidden;
+  h1 {
+    font-size: max(15px, 1.2vw);
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    color: #4d4d4d;
+    cursor: pointer;
+    gap: 5px;
+    transition: 0.3s ease-in;
+    &:hover {
+      color: var(--main-color);
+      transition: 0.3s ease-in;
+      svg {
+        color: var(--main-color);
+      }
+    }
+    svg {
+      font-size: max(15px, 1.2vw);
+      color: #4d4d4d;
+      transition: 0.3s ease-in;
+    }
+  }
+  .top-burgers {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: max(10px, 1vw) 0;
+    padding: 0 7.5%;
+
+  }
+  .top-burgers1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 0 7.5%;
+    @media (max-width:1000px) {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    .left-buttons {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: max(20px, 1.5vw);
+      @media (max-width:1000px) {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .button {
+        padding: max(5px, 0.4vw) max(15px, 1.5vw) max(5px, 0.4vw);
+      }
+      .btn1 {
+        padding: max(5px, 0.4vw) max(15px, 1.5vw) max(5px, 0.4vw);
+        border: none;
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+      
+      }
+    }
+    .right-buttons {
+      .btn1 {
+        padding: max(5px, 0.4vw) max(15px, 1.5vw) max(5px, 0.4vw);
+        border: none;
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+        display: flex;
+        align-items: center;
+        gap: max(5px, 0.5vw);
+      }
+    }
+  }
+
+  .middle-burgers {
+    margin: max(30px, 2.5vw) 0;
+    position: relative;
+    @media (max-width:1000px) {
+      margin-top: max(70px,9vw);
+     }
+    .rec-arrow {
+      background-color:#ADADAD !important;
+      width: max(35px, 3.33vw) !important;
+      height: max(50px, 3.33vw) !important;
+      border-radius: 50% !important;
+      display: flex !important;
+      align-items: center !important;
+      position: absolute !important;
+      justify-content: center !important;
+      border: none !important;
+      color: #fff !important;
+    }
+    .rec-arrow-right {
+      position: absolute;
+      right: 1.5%;
+    }
+    .rec-arrow-left {
+      position: absolute;
+      left: 1.5%;
+    }
+    .rec-pagination {
+      display: none;
+    }
+    .card-menu {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+      gap: 3rem 0.5vw;
+      margin: max(20px, 2vw) auto;
+      cursor: pointer;
+      @media (max-width: 1300px) {
+        display: flex;
+        justify-content: center;
+        gap: 3rem 2vw;
+      }
+    }
+    .menu-item {
+      width: calc(24% - 25px);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      @media (max-width: 1300px) {
+        width: calc(27% - 25px);
+        margin-left: 5%;
+      }
+      .image1 {
+        width: 40%;
+        height: 100%;
+        z-index: 2;
+      }
+    }
+    .bottom-chosen {
+      h2 {
+        font-size: max(15px, 1.3vw);
+        font-weight: 500;
+      }
+      .small {
+        font-size: max(13px, 0.8vw);
+        width: 70%;
+      }
+    }
+    .price {
+      margin: max(4px, 0.4vw) 0;
+      span {
+        font-size: max(13px, 1vw);
+        margin: max(4px, 0.4vw) 0;
+        color: var(--main-color);
+      }
+    }
+    .house {
+      width: 80%;
+      @media (max-width: 1300px) {
+        width: 90%;
+      }
+      .small {
+        font-size: max(13px, 0.8vw);
+      }
+    }
+    .line-bottom {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: max(5px, 1vw);
+      width: 82%;
+      margin-top: max(7px, 0.7vw);
+      @media (max-width:800px) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+     }
+      .button {
+        padding: max(5px, 0.4vw) max(15px, 1.2vw) max(5px, 0.4vw);
+      }
+      .right-btn {
+        display: flex;
+        align-items: center;
+        .btn2 {
+          display: flex;
+          align-items: center;
+          padding: max(5px, 0.4vw) max(15px, 1.2vw) max(5px, 0.4vw);
+          gap: max(5px, 0.5vw);
+          background: none;
+          border: none;
+          font-size: max(14px,1vw);
+          color: #4d4d4d;
+          font-weight: 500;
+        }
+        svg {
+          color: var(--main-color);
+          -webkit-animation: heartbeat 1s ease-in-out infinite both;
+	        animation: heartbeat 1s ease-in-out infinite both;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1000px) {
+  .burgers-container {
+    .middle-burgers {
+      padding: 0 5%;
+      @media (max-width:600px) {
+        padding: 0 2.5%;
+      }
+      .rec-arrow {
+        display: none !important;
+      }
+      .rec-pagination {
+        display: flex;
+      }
+      .rec-pagination {
+        justify-content: center;
+        display: flex;
+        width: 100%;
+        padding-left: 1%;
+      }
+      .rec-dot {
+        width: max(17.5px, 1.35vw) !important;
+        height: max(4px, 0.3vw) !important;
+        border-radius: max(3px, 0.25vw) !important;
+        margin: 0 !important;
+        border: 0 !important;
+        box-shadow: none !important;
+        background: #bbb !important;
+        margin: 0 max(3px, 0.2vw) !important;
+        &:hover,
+        &:active,
+        &:focus {
+          background: var(--main-color) !important;
+        }
+      }
+      .rec-dot_active {
+        background: var(--main-color) !important;
+        width: max(25px, 2.25vw) !important;
+      }
+
+      .card-menu {
+        display: flex;
+        justify-content: space-between;
+        @media (max-width:800px) {
+            justify-content: center;
+        }
+      }
+      .menu-item {
+        width: calc(45% - 25px);
+        display: flex;
+        margin-left: 0;
+        @media (max-width:800px) {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            width: calc(80% - 25px);
+        }
+        @media (max-width:600px) {
+            width: calc(100% - 25px);
+          }
+        .image1 {
+          width: 40%;
+          @media (max-width:800px) {
+           width: 90%;
+        }
+        }
+      }
+      .bottom-chosen {
+        .small {
+          width: 100%;
+        }
+      }
+      .house {
+        width: 100%;
+      }
+    }
+  }
+}
+
+ @-webkit-keyframes heartbeat {
+  from {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: center center;
+            transform-origin: center center;
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+  10% {
+    -webkit-transform: scale(0.91);
+            transform: scale(0.91);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  17% {
+    -webkit-transform: scale(0.98);
+            transform: scale(0.98);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+  33% {
+    -webkit-transform: scale(0.87);
+            transform: scale(0.87);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  45% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+}
+@keyframes heartbeat {
+  from {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: center center;
+            transform-origin: center center;
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+  10% {
+    -webkit-transform: scale(0.91);
+            transform: scale(0.91);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  17% {
+    -webkit-transform: scale(0.98);
+            transform: scale(0.98);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+  33% {
+    -webkit-transform: scale(0.87);
+            transform: scale(0.87);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  45% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+}

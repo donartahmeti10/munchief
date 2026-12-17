@@ -1,0 +1,189 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Filter/img1.webp",
+        "stars": "/Images/Filter/stars1.webp",
+        "title": "Metroch",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Filter/img2.webp",
+        "stars": "/Images/Filter/stars1.webp",
+        "shadow":"Shadow",
+        "closed": "Mbyllur tani",
+        "title": "Wright",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Filter/img3.webp",
+        "stars": "/Images/Filter/stars1.webp",
+        "title": "Wallachia",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Filter/img4.webp",
+        "stars": "/Images/Filter/stars1.webp",
+        "title": "Flippovskaya",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Filter/img5.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "title": "Elli Boujee",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Filter/img6.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "title": "Hazelwoods",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Filter/img7.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "title": "Marie T",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Filter/img8.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "shadow":"Shadow",
+        "closed": "Mbyllur tani",
+        "title": "ReedPasta",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Filter/img9.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "title": "GSteak",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Filter/img10.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "title": "Norris",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Filter/img11.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "shadow":"Shadow",
+        "closed": "Mbyllur tani",
+        "title": "Ford Food",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Filter/img12.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "title": "Bulger Burger",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Filter/img13.webp",
+        "stars": "/Images/Filter/stars3.webp",
+        "title": "The Smiths",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Filter/img14.webp",
+        "stars": "/Images/Filter/stars3.webp",
+        "title": "Pixies",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Filter/img15.webp",
+        "stars": "/Images/Filter/stars3.webp",
+        "title": "Medusa",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Filter/img16.webp",
+        "stars": "/Images/Filter/stars3.webp",
+        "title": "Rachel Claire",
+        "price": "California",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      }
+    ]
+  }
+]

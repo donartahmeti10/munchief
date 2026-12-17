@@ -1,0 +1,213 @@
+.pick-container {
+  background-color: #f15a29;
+  padding: 6% 0;
+  position: relative;
+  overflow: hidden;
+  .img-pick1 {
+    content: url("../../../assets/Support/meal.png");
+    position: absolute;
+    top: 15%;
+    right: -7%;
+    width: max(30px, 20vw);
+  }
+  .img-pick2 {
+    content: url("../../../assets/Support/pancake.png");
+    position: absolute;
+    top: 20%;
+    left: -5%;
+    width: max(30px, 15vw);
+  }
+  .img-pick3 {
+    content: url("../../../assets/Support/Group\ 12536.png");
+    position: absolute;
+    top: 20%;
+    right: 13%;
+    width: max(30px, 5vw);
+  }
+  .img-pick4 {
+    content: url("../../../assets/Support/Group\ 12540.png");
+    position: absolute;
+    top: 13%;
+    right: 35%;
+    width: max(30px, 5vw);
+  }
+  .img-pick5 {
+    content: url("../../../assets/Support/Group\ 12535.png");
+    position: absolute;
+    bottom: 13%;
+    right: 37%;
+    width: max(30px, 5vw);
+  }
+  .img-pick6 {
+    content: url("../../../assets/Support/Group\ 12538.png");
+    position: absolute;
+    top: 23%;
+    left: 37%;
+    width: max(30px, 5vw);
+  }
+  .img-pick7 {
+    content: url("../../../assets/Support/Group\ 12534.png");
+    position: absolute;
+    top: 23%;
+    left: 15%;
+    width: max(30px, 4vw);
+  }
+  .img-pick8 {
+    content: url("../../../assets/Support/Group\ 12539.png");
+    position: absolute;
+    bottom: 10%;
+    left: 12%;
+    width: max(30px, 3vw);
+  }
+  .boxes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 20%;
+    @media (max-width: 1200px) {
+      padding: 0 15%;
+    }
+    @media (max-width: 800px) {
+      padding: 0 10%;
+    }
+  }
+  .box1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    gap: max(10px, 0.7vw);
+    .image-container-pick {
+      width: max(50px, 4vw);
+      height: max(50px, 4vw);
+      border: 1.5px solid #fff;
+      border-radius: 50%;
+      background-color: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: 0.3s ease-in-out;
+      svg {
+        font-size: max(15px, 1.5vw);
+        color: #fff;
+        -webkit-animation: heartbeat 1.5s ease-in-out infinite both;
+        animation: heartbeat 1.5s ease-in-out infinite both;
+      }
+      &:hover {
+        background-color: #fff;
+        transition: 0.3s ease-in-out;
+        svg {
+          color: #f15a29;
+          transition: 0.3s ease-in-out;
+        }
+      }
+    }
+    h5 {
+      font-size: max(15px, 1.2vw);
+      color: #fff;
+      font-weight: 400;
+    }
+    small {
+      font-size: max(10px, 0.8vw);
+      color: #fff;
+    }
+  }
+}
+
+
+@media (max-width:700px) {
+    .pick-container{
+        .boxes{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4.5rem;
+            padding: 0 5%;
+        }
+        .img-pick2{
+            width: 25%;
+            top: 30%;
+            left:-5%;
+            display: none;
+        }
+        .img-pick1{
+            width: 35%;
+            top: 30%;
+            right: -13%;
+            display: none;
+           
+        }
+    }
+}
+
+ @-webkit-keyframes heartbeat {
+  from {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: center center;
+            transform-origin: center center;
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+  10% {
+    -webkit-transform: scale(0.91);
+            transform: scale(0.91);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  17% {
+    -webkit-transform: scale(0.98);
+            transform: scale(0.98);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+  33% {
+    -webkit-transform: scale(0.87);
+            transform: scale(0.87);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  45% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+}
+@keyframes heartbeat {
+  from {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: center center;
+            transform-origin: center center;
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+  10% {
+    -webkit-transform: scale(0.91);
+            transform: scale(0.91);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  17% {
+    -webkit-transform: scale(0.98);
+            transform: scale(0.98);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+  33% {
+    -webkit-transform: scale(0.87);
+            transform: scale(0.87);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  45% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+}

@@ -1,0 +1,113 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/kids1.webp",
+        "title": "HAMBURGER ME DJATH I KUQ",
+        "price": "$2.00",
+        "content": "Mish viçi, pulë e pjekur në skarë, gjeldeti, petë perimesh me djathë amerikan dhe sallatë jeshile dhe domate.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/kids2.webp",
+        "title": "KORN DOGGIES",
+        "price": "$2.00",
+        "content": "Copëza të vogla mish pule të pjekur në zjarr me një anë të salcës për të larë.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/kids3.webp",
+        "title": "PULË E PJEKUR",
+        "price": "$2.50",
+        "content": "Copëza të vogla mish pule të pjekur në zjarr me një anë të salcës për të larë.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/kids4.webp",
+        "title": "MAC ËSHTË E JUAJ",
+        "price": "$2.00",
+        "content": "Mish viçi, pulë e pjekur në skarë, gjeldeti, petë perimesh me djathë amerikan dhe sallatë jeshile dhe domate.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/kids1.webp",
+        "title": "HAMBURGER ME DJATH I KUQ",
+        "price": "$2.00",
+        "content": "Mish viçi, pulë e pjekur në skarë, gjeldeti, petë perimesh me djathë amerikan dhe sallatë jeshile dhe domate.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/kids2.webp",
+        "title": "KORN DOGGIES",
+        "price": "$2.00",
+        "content": "Copëza të vogla mish pule të pjekur në zjarr me një anë të salcës për të larë.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/kids3.webp",
+        "title": "PULË E PJEKUR",
+        "price": "$2.50",
+        "content": "Copëza të vogla mish pule të pjekur në zjarr me një anë të salcës për të larë.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/kids4.webp",
+        "title": "MAC ËSHTË E JUAJ",
+        "price": "$2.00",
+        "content": "Mish viçi, pulë e pjekur në skarë, gjeldeti, petë perimesh me djathë amerikan dhe sallatë jeshile dhe domate.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/kids1.webp",
+        "title": "HAMBURGER ME DJATH I KUQ",
+        "price": "$2.00",
+        "content": "Mish viçi, pulë e pjekur në skarë, gjeldeti, petë perimesh me djathë amerikan dhe sallatë jeshile dhe domate.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/kids2.webp",
+        "title": "KORN DOGGIES",
+        "price": "$2.00",
+        "content": "Copëza të vogla mish pule të pjekur në zjarr me një anë të salcës për të larë.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/kids3.webp",
+        "title": "PULË E PJEKUR",
+        "price": "$2.50",
+        "content": "Copëza të vogla mish pule të pjekur në zjarr me një anë të salcës për të larë.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/kids4.webp",
+        "title": "MAC ËSHTË E JUAJ",
+        "price": "$2.00",
+        "content": "Mish viçi, pulë e pjekur në skarë, gjeldeti, petë perimesh me djathë amerikan dhe sallatë jeshile dhe domate.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      }
+    ]
+  }
+]

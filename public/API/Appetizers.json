@@ -1,0 +1,77 @@
+[
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/nuggets1.webp",
+          "title": "RED BONELESS WINGS",
+          "price": "$2.50",
+          "content": "All-white meat boneless wings with your choice of sauce, served on a bed of Yukon kettle chips.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/nuggets2.webp",
+          "title": "SCORPION WINGS",
+          "price": "$3.00",
+          "content": "Boneless or Bone-In Wings tossed in spicy Pepper Sauce and drizzled with Whiskey BBQ Sauce.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/nuggets3.webp",
+          "title": "FRIED PICKLE NICKELS",
+          "price": "$2.00",
+          "content": "House-made guac, hardwood-smoked bacon, Provolone, pickles, lettuce, tomatoes and mayo.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/nuggets4.webp",
+          "title": "PRETZEL BITES",
+          "price": "$2.00",
+          "content": "Boneless or Bone-In Wings tossed in spicy Pepper Sauce and drizzled with Whiskey BBQ Sauce.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/nuggets1.webp",
+          "title": "RED BONELESS WINGS",
+          "price": "$2.50",
+          "content": "All-white meat boneless wings with your choice of sauce, served on a bed of Yukon kettle chips.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/nuggets2.webp",
+          "title": "SCORPION WINGS",
+          "price": "$3.00",
+          "content": "Boneless or Bone-In Wings tossed in spicy Pepper Sauce and drizzled with Whiskey BBQ Sauce.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/nuggets3.webp",
+          "title": "FRIED PICKLE NICKELS",
+          "price": "$2.00",
+          "content": "House-made guac, hardwood-smoked bacon, Provolone, pickles, lettuce, tomatoes and mayo.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/nuggets4.webp",
+          "title": "PRETZEL BITES",
+          "price": "$2.00",
+          "content": "Boneless or Bone-In Wings tossed in spicy Pepper Sauce and drizzled with Whiskey BBQ Sauce.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        }
+      ]
+    }
+  ]
+  

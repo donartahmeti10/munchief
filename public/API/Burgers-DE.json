@@ -1,0 +1,114 @@
+[
+
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/burger1.webp",
+          "title": "HAMBURGER KALIFORNIEN",
+          "price": "$3.50",
+          "content": "Hausgemachte Guacamole, geräucherter Bauchspeck, Provolone, Essiggurken, Salat, Tomaten und Mayonnaise.",
+          "button": "In den Warenkorb",
+          "button2": "EXTRA HINZUFÜGEN"
+        },
+        {
+          "img": "/Images/Burgers/burger2.webp",
+          "title": "SCHWARZ UND BLAU",
+          "price": "$3.00",
+          "content": "Gedünstete und geschwärzte Portobello-Pilze, karamellisierte Zwiebeln, cremige Käsesauce.",
+          "button": "In den Warenkorb",
+          "button2": "EXTRA HINZUFÜGEN"
+        },
+        {
+          "img": "/Images/Burgers/burger3.webp",
+          "title": "HÜHNERBURGER",
+          "price": "$2.50",
+          "content": "Hausgemachte Guacamole, geräucherter Bauchspeck, Provolone, Essiggurken, Salat, Tomaten und Mayonnaise.",
+          "button": "In den Warenkorb",
+          "button2": "EXTRA HINZUFÜGEN"
+        },
+        {
+          "img": "/Images/Burgers/burger4.webp",
+          "title": "VEGANER BURGER",
+          "price": "$3.50",
+          "content": "Veganes Patty aus Urgetreide und Quinoa mit hausgemachtem Salsa, frischen Avocadoscheiben und Salat.",
+          "button": "In den Warenkorb",
+          "button2": "EXTRA HINZUFÜGEN"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/burger1.webp",
+          "title": "HAMBURGER KALIFORNIEN",
+          "price": "$3.50",
+          "content": "Hausgemachte Guacamole, geräucherter Bauchspeck, Provolone, Essiggurken, Salat, Tomaten und Mayonnaise.",
+          "button": "In den Warenkorb",
+          "button2": "EXTRA HINZUFÜGEN"
+        },
+        {
+          "img": "/Images/Burgers/burger2.webp",
+          "title": "SCHWARZ UND BLAU",
+          "price": "$3.00",
+          "content": "Gedünstete und geschwärzte Portobello-Pilze, karamellisierte Zwiebeln, cremige Käsesauce.",
+          "button": "In den Warenkorb",
+          "button2": "EXTRA HINZUFÜGEN"
+        },
+        {
+          "img": "/Images/Burgers/burger3.webp",
+          "title": "HÜHNERBURGER",
+          "price": "$2.50",
+          "content": "Hausgemachte Guacamole, geräucherter Bauchspeck, Provolone, Essiggurken, Salat, Tomaten und Mayonnaise.",
+          "button": "In den Warenkorb",
+          "button2": "EXTRA HINZUFÜGEN"
+        },
+        {
+          "img": "/Images/Burgers/burger4.webp",
+          "title": "VEGANER BURGER",
+          "price": "$3.50",
+          "content": "Veganes Patty aus Urgetreide und Quinoa mit hausgemachtem Salsa, frischen Avocadoscheiben und Salat.",
+          "button": "In den Warenkorb",
+          "button2": "EXTRA HINZUFÜGEN"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/burger1.webp",
+          "title": "HAMBURGER KALIFORNIEN",
+          "price": "$3.50",
+          "content": "Hausgemachte Guacamole, geräucherter Bauchspeck, Provolone, Essiggurken, Salat, Tomaten und Mayonnaise.",
+          "button": "In den Warenkorb",
+          "button2": "EXTRA HINZUFÜGEN"
+        },
+        {
+          "img": "/Images/Burgers/burger2.webp",
+          "title": "SCHWARZ UND BLAU",
+          "price": "$3.00",
+          "content": "Gedünstete und geschwärzte Portobello-Pilze, karamellisierte Zwiebeln, cremige Käsesauce.",
+          "button": "In den Warenkorb",
+          "button2": "EXTRA HINZUFÜGEN"
+        },
+        {
+          "img": "/Images/Burgers/burger3.webp",
+          "title": "HÜHNERBURGER",
+          "price": "$2.50",
+          "content": "Hausgemachte Guacamole, geräucherter Bauchspeck, Provolone, Essiggurken, Salat, Tomaten und Mayonnaise.",
+          "button": "In den Warenkorb",
+          "button2": "EXTRA HINZUFÜGEN"
+        },
+        {
+          "img": "/Images/Burgers/burger4.webp",
+          "title": "VEGANER BURGER",
+          "price": "$3.50",
+          "content": "Veganes Patty aus Urgetreide und Quinoa mit hausgemachtem Salsa, frischen Avocadoscheiben und Salat.",
+          "button": "In den Warenkorb",
+          "button2": "EXTRA HINZUFÜGEN"
+        }
+      ]
+    }
+  ]

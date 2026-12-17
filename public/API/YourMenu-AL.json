@@ -1,0 +1,229 @@
+[
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image1.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Sallatë Caesar",
+          "price": "12.49",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image2.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Steak Verë",
+          "price": "14.99",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image3.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Pasta Hudhër",
+          "price": "7.99",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image4.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Burger i Madh",
+          "price": "3.49",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image5.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Pica Quatro",
+          "price": "6.99",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image6.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Salmon Limoni",
+          "price": "9.99",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image7.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Cheesecake i Kuq",
+          "price": "4.99",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image8.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Cheesecake Çokollatë",
+          "price": "4.49",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image9.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Burger Mish",
+          "price": "6.99",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image10.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Sanduiç Me Djath",
+          "price": "6.99",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image11.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Pica Me Suxhuk",
+          "price": "6.99",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image12.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Tortë Çokollatë",
+          "price": "6.99",
+          "order": "Porosit Tani"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image4.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Burger i Madh",
+          "price": "3.49",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image9.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Burger Mish",
+          "price": "6.99",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image10.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Sanduiç Me Djath",
+          "price": "6.99",
+          "order": "Porosit Tani"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image1.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Sallatë Caesar",
+          "price": "12.49",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image3.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Pasta Hudhër",
+          "price": "7.99",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image10.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Sanduiç Me Djath",
+          "price": "6.99",
+          "order": "Porosit Tani"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image5.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Pica Quatro",
+          "price": "6.99",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image6.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Salmon Limoni",
+          "price": "9.99",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image11.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Pica Me Suxhuk",
+          "price": "6.99",
+          "order": "Porosit Tani"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image2.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Steak Verë",
+          "price": "14.99",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image4.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Burger i Madh",
+          "price": "3.49",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image6.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Somon Limoni",
+          "price": "9.99",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image9.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Burger Mish",
+          "price": "6.99",
+          "order": "Porosit Tani"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image7.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Cheesecake i Kuq",
+          "price": "4.99",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image8.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Cheesecake Çokollatë",
+          "price": "4.49",
+          "order": "Porosit Tani"
+        },
+        {
+          "img": "/Images/Menu/image12.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Tortë Çokollatë",
+          "price": "6.99",
+          "order": "Porosit Tani"
+        }
+      ]
+    }
+  ]
+  

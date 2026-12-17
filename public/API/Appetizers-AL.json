@@ -1,0 +1,113 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/nuggets1.webp",
+        "title": "KRAHË PULE TË KUQ PA KOCKA",
+        "price": "$2.50",
+        "content": "Krahë pule krejt të bardhë pa kocka me salcë të zgjedhur nga ju, shërbehet me patate të skuqura në kazan Yukon.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/nuggets2.webp",
+        "title": "KRAHË AKREPI",
+        "price": "$3.00",
+        "content": "Krahë pa kocka ose me kocka të hedhura në salcë biber pikante dhe të lyer me salcë BBQ Uiski.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/nuggets3.webp",
+        "title": "KASTRAVEC TURSHI TË SKUQUR",
+        "price": "$2.00",
+        "content": "Sos i bërë në shtëpi, speca të tymosur, gjalpë e bërë në zjarr të drurit, Provolone, turshi, lakër, domate dhe majonezë.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/nuggets4.webp",
+        "title": "GJEVREK TË VEGJËL",
+        "price": "$2.00",
+        "content": "Krahë pa kocka ose me kocka të hedhura në salcë biber pikante dhe të lyer me salcë BBQ Uiski.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/nuggets1.webp",
+        "title": "KRAHË PULE TË KUQ PA KOCKA",
+        "price": "$2.50",
+        "content": "Krahë pule krejt të bardhë pa kocka me salcë të zgjedhur nga ju, shërbehet me patate të skuqura në kazan Yukon.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/nuggets2.webp",
+        "title": "KRAHË AKREPI",
+        "price": "$3.00",
+        "content": "Krahë pa kocka ose me kocka të hedhura në salcë biber pikante dhe të lyer me salcë BBQ Uiski.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/nuggets3.webp",
+        "title": "KASTRAVEC TURSHI TË SKUQUR",
+        "price": "$2.00",
+        "content": "Sos i bërë në shtëpi, speca të tymosur, gjalpë e bërë në zjarr të drurit, Provolone, turshi, lakër, domate dhe majonezë.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/nuggets4.webp",
+        "title": "GJEVREK TË VEGJËL",
+        "price": "$2.00",
+        "content": "Krahë pa kocka ose me kocka të hedhura në salcë biber pikante dhe të lyer me salcë BBQ Uiski.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/nuggets1.webp",
+        "title": "KRAHË PULE TË KUQ PA KOCKA",
+        "price": "$2.50",
+        "content": "Krahë pule krejt të bardhë pa kocka me salcë të zgjedhur nga ju, shërbehet me patate të skuqura në kazan Yukon.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/nuggets2.webp",
+        "title": "KRAHË AKREPI",
+        "price": "$3.00",
+        "content": "Krahë pa kocka ose me kocka të hedhura në salcë biber pikante dhe të lyer me salcë BBQ Uiski.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/nuggets3.webp",
+        "title": "KASTRAVEC TURSHI TË SKUQUR",
+        "price": "$2.00",
+        "content": "Sos i bërë në shtëpi, speca të tymosur, gjalpë e bërë në zjarr të drurit, Provolone, turshi, lakër, domate dhe majonezë.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/nuggets4.webp",
+        "title": "GJEVREK TË VEGJËL",
+        "price": "$2.00",
+        "content": "Krahë pa kocka ose me kocka të hedhura në salcë biber pikante dhe të lyer me salcë BBQ Uiski.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO EXTRA"
+      }
+    ]
+  }
+]

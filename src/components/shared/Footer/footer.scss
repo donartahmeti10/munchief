@@ -1,0 +1,213 @@
+footer {
+  background-color: #090909;
+  position: relative;
+  flex-wrap: wrap;
+  padding-top: 2.5%;
+  .middle-footer {
+    display: flex;
+    padding: 1.5% 5%;
+  }
+  .left-side {
+    display: flex;
+    flex-direction: column;
+    .box1 {
+      cursor: pointer;
+      .munchief {
+        font-size: max(20px, 2.5vw);
+        font-weight: 400;
+        color: hsl(0, 0%, 100%);
+        &:hover {
+          color: var(--main-color);
+        }
+      }
+      // .nav-logo3 {
+      //   content: url("../../../assets/Find/Ellipse\ 245.png");
+      //   width: max(20px,2vw);
+      //   top: max(15px,2vw);
+      //   right:max(10px,94.6vw);
+      //   position: absolute;
+      //   @media (max-width:500px) {
+      //     top: max(15px,2vw);
+      //     right:93%;
+      //   }
+      // }
+      // .nav-logo4 {
+      //   content: url("../../../assets/Find/Group\ 12526.png");
+      //   width:max(15px,1.6vw);
+      //   position: absolute;
+      //   right:max(5px,94.8vw);
+      //   z-index: 2;
+      //   display: block;
+      //   animation: shake 1s infinite;
+      //   @media (max-width:500px) {
+      //     top: max(15px,2vw);
+      //     right:93.5%;
+      //   }
+      // }
+    }
+    .phone {
+      display: flex;
+      align-items: center;
+      color: #fff;
+      gap: max(5px, 0.5vw);
+      margin: max(20px, 1.5vw) 0;
+      svg {
+        font-size: max(13px, 1.3vw);
+      }
+      p {
+        cursor: pointer;
+        font-size: max(13px, 1vw);
+      }
+    }
+    .mail {
+      display: flex;
+      align-items: center;
+      color: #fff;
+      gap: max(5px, 0.5vw);
+      cursor: pointer;
+      svg {
+        font-size: max(13px, 1.3vw);
+      }
+      p {
+        cursor: pointer;
+        font-size: max(13px, 1vw);
+      }
+    }
+    .get {
+      display: flex;
+      align-items: center;
+      gap: max(10px, 1vw);
+      margin-top: max(15px, 1vw);
+    }
+    .apple,
+    .samsung {
+      width: max(110px, 9vw);
+      height: max(35px, 2.5vw);
+      padding: 0 5px;
+      background-color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: 0.1s ease-in;
+      &:hover {
+        transition: 0.1s ease-in;
+        background-color: var(--main-color);
+        color: #fff;
+        svg {
+          color: #fff;
+        }
+      }
+      svg {
+        font-size: max(14px, 1vw);
+        color: #303030;
+      }
+    }
+    .text-get {
+      display: flex;
+      flex-direction: column;
+      small {
+        font-size: max(10px, 0.7vw);
+        color: #363636;
+      }
+      span {
+        font-size: max(12px, 0.8vw);
+        font-weight: 600;
+        color: #303030;
+      }
+    }
+  }
+  .right-side {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    width: 100%;
+    padding-bottom: 2.5%;
+    h6 {
+      color: #f5f5f5;
+      font-size: max(15px, 1.3vw);
+      margin-bottom: max(5px, 0.7vw);
+      font-weight: 300;
+    }
+    ul {
+      display: flex;
+      flex-direction: column;
+      a {
+        font-size: max(13px, 0.9vw);
+        color: #a8a8a8;
+        padding: 8px 0;
+        font-weight: 300;
+        &:hover {
+          color: var(--main-color);
+        }
+      }
+    }
+  }
+
+  .bottom-footer {
+    display: flex;
+    align-items: center;
+    padding: 1.5% 5%;
+    justify-content: space-between;
+    border-top: 1px solid #707070;
+    cursor: pointer;
+    small {
+      font-size: max(13px, 1vw);
+      color: #fff;
+      &:hover {
+        color: var(--second-color);
+      }
+    }
+    .right-bottom {
+      display: flex;
+      align-items: center;
+      .gap-text {
+        display: flex;
+        align-items: center;
+        gap: max(7px, 0.7vw);
+        p {
+          font-size: max(13px, 1vw);
+          color: #fff;
+          cursor: pointer;
+          &:hover {
+            color: var(--second-color);
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1000px) {
+  footer {
+    .middle-footer {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      gap: max(30px, 2.5vw);
+    }
+    .left-side {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+    }
+    .right-side {
+      display: flex;
+      gap: 2.5rem 3.5rem;
+    }
+    .bottom-footer {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      gap: 1rem;
+      text-align: center;
+      .right-bottom {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+      }
+    }
+  }
+}

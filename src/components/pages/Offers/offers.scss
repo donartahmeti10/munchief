@@ -1,0 +1,118 @@
+.offers {
+  position: relative;
+  padding: 0 5%;
+  margin-bottom: max(30px, 2.5vw);
+  h1 {
+    font-size: max(20px, 2vw);
+    color: #2a2a2a;
+    font-weight: 400;
+    text-align: center;
+  }
+
+  .wrapper{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 2rem;
+    margin: max(20px, 2.5vw) 0;
+    @media (max-width:1250px) {
+      flex-wrap: wrap;
+    }
+    .menu-item{
+      display: flex;
+      position: relative;
+      flex-wrap: wrap;
+      cursor: pointer;
+      overflow: hidden;
+      transition: .4s ease-in-out;
+      &:hover .offers-detail {
+        position: absolute;
+        bottom: 0;
+        transition: .5s ease-in-out;
+      }
+      .image1{
+        width: 100%;
+        height: 100%;
+      }
+      .offers-detail{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        bottom: -210px;
+        z-index: 3;
+        .shadow{
+          background: linear-gradient(89deg,rgba(15,13,15,.7),hsla(0,0%,0%,.48));
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        border-radius: max(25px,2.3vw);
+        top: 0;
+        left: 0;
+        z-index: -1; 
+        @media (max-width:1100px) {
+          border-radius: max(30px,2.8vw);
+        }
+        }
+        h4{
+          font-size: max(15px,1.2vw);
+          margin-bottom: max(4px,.5vw);
+          color: #FFFFFF;
+        }
+        p{
+          font-size: max(13px,1vw);
+          margin-bottom: 3px;
+          color: #E1E1E1;
+        }
+      }
+    }
+    
+  }
+  .email-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    background: transparent;
+    border: 1px solid #a8a8a8;
+    width: 90%;
+    border-radius: max(15px, 1.5vw);
+    @media (max-width: 850px) {
+      width: 100%;
+    }
+    span {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: max(12.5px, 1.15vw);
+      margin: 0 max(5px, 0.35vw) 0 max(2vw, 15px);
+      color: #ddd;
+    }
+    small {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: max(12.5px, 1.15vw);
+      margin: 0 max(5px, 1vw) 0 max(2vw, 15px);
+      color: #ddd;
+    }
+    input {
+      border: 0;
+      background: none;
+      flex: 1;
+      height: max(30px, 2.5vw);
+      font-size: max(10px, 0.8vw);
+      margin-left: max(10px, 1vw);
+      color: #000;
+      &::placeholder {
+        color: #c4c4c4;
+      }
+      &:focus {
+        outline: none;
+      }
+    }
+  }
+}

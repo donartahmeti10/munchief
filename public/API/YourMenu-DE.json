@@ -1,0 +1,229 @@
+[
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image1.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Cäsarsalat",
+          "price": "12.49",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image2.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Weinsteak",
+          "price": "14.99",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image3.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Knoblauchnudeln",
+          "price": "7.99",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image4.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Großer Burger",
+          "price": "3.49",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image5.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Quatro Pizza",
+          "price": "6.99",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image6.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Zitronenlachs",
+          "price": "9.99",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image7.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Roter Käsekuchen",
+          "price": "4.99",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image8.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Schokoladen-Käsekuchen",
+          "price": "4.49",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image9.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Rindfleisch-Burger",
+          "price": "6.99",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image10.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Käsesandwich",
+          "price": "6.99",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image11.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Pepperoni Pizza",
+          "price": "6.99",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image12.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Schokoladenkuchen",
+          "price": "6.99",
+          "order": "Jetzt bestellen"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image4.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Großer Burger",
+          "price": "3.49",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image9.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Rindfleisch-Burger",
+          "price": "6.99",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image10.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Käsesandwich",
+          "price": "6.99",
+          "order": "Jetzt bestellen"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image1.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Cäsarsalat",
+          "price": "12.49",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image3.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Knoblauchnudeln",
+          "price": "7.99",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image10.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Käsesandwich",
+          "price": "6.99",
+          "order": "Jetzt bestellen"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image5.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Quatro Pizza",
+          "price": "6.99",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image6.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Zitronenlachs",
+          "price": "9.99",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image11.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Pepperoni Pizza",
+          "price": "6.99",
+          "order": "Jetzt bestellen"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image2.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Weinsteak",
+          "price": "14.99",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image4.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Großer Burger",
+          "price": "3.49",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image6.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Zitronenlachs",
+          "price": "9.99",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image9.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Rindfleisch-Burger",
+          "price": "6.99",
+          "order": "Jetzt bestellen"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image7.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Roter Käsekuchen",
+          "price": "4.99",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image8.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Schokoladen-Käsekuchen",
+          "price": "4.49",
+          "order": "Jetzt bestellen"
+        },
+        {
+          "img": "/Images/Menu/image12.webp",
+          "shadow": "/Images/Menu/shadow.webp",
+          "title": "Schokoladenkuchen",
+          "price": "6.99",
+          "order": "Jetzt bestellen"
+        }
+      ]
+    }
+  ]
+  

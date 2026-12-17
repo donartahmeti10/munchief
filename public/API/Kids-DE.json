@@ -1,0 +1,113 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/kids1.webp",
+        "title": "RED'S KÄSEBURGER",
+        "price": "$2.00",
+        "content": "Rindfleisch, gegrilltes Hähnchen, Truthahn, Gemüsepatty mit Amerikanischem Käse, Salat und Tomaten.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/kids2.webp",
+        "title": "MAISKÖRNER",
+        "price": "$2.00",
+        "content": "Bite-sized Streifen gegrilltes Hähnchenbrust mit einer Seite Dip-Sauce.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/kids3.webp",
+        "title": "GEGRIFFENES HÜHNCHEN",
+        "price": "$2.50",
+        "content": "Bite-sized Streifen gegrilltes Hähnchenbrust mit einer Seite Dip-Sauce.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/kids4.webp",
+        "title": "MAC ES DEIN",
+        "price": "$2.00",
+        "content": "Rindfleisch, gegrilltes Hähnchen, Truthahn, Gemüsepatty mit Amerikanischem Käse, Salat und Tomaten",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/kids1.webp",
+        "title": "RED'S KÄSEBURGER",
+        "price": "$2.00",
+        "content": "Rindfleisch, gegrilltes Hähnchen, Truthahn, Gemüsepatty mit Amerikanischem Käse, Salat und Tomaten.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/kids2.webp",
+        "title": "MAISKÖRNER",
+        "price": "$2.00",
+        "content": "Bite-sized Streifen gegrilltes Hähnchenbrust mit einer Seite Dip-Sauce.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/kids3.webp",
+        "title": "GEGRIFFENES HÜHNCHEN",
+        "price": "$2.50",
+        "content": "Bite-sized Streifen gegrilltes Hähnchenbrust mit einer Seite Dip-Sauce.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/kids4.webp",
+        "title": "MAC ES DEIN",
+        "price": "$2.00",
+        "content": "Rindfleisch, gegrilltes Hähnchen, Truthahn, Gemüsepatty mit Amerikanischem Käse, Salat und Tomaten",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/kids1.webp",
+        "title": "RED'S KÄSEBURGER",
+        "price": "$2.00",
+        "content": "Rindfleisch, gegrilltes Hähnchen, Truthahn, Gemüsepatty mit Amerikanischem Käse, Salat und Tomaten.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/kids2.webp",
+        "title": "MAISKÖRNER",
+        "price": "$2.00",
+        "content": "Bite-sized Streifen gegrilltes Hähnchenbrust mit einer Seite Dip-Sauce.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/kids3.webp",
+        "title": "GEGRIFFENES HÜHNCHEN",
+        "price": "$2.50",
+        "content": "Bite-sized Streifen gegrilltes Hähnchenbrust mit einer Seite Dip-Sauce.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/kids4.webp",
+        "title": "MAC ES DEIN",
+        "price": "$2.00",
+        "content": "Rindfleisch, gegrilltes Hähnchen, Truthahn, Gemüsepatty mit Amerikanischem Käse, Salat und Tomaten",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      }
+    ]
+  }
+]

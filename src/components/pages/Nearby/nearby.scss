@@ -1,0 +1,72 @@
+.nearby{
+    position: relative;
+    padding: 0 10%;
+    margin:max(20px,3vw) 0;
+    @media (max-width:1200px) {
+        padding: 0 5%;
+    }
+    .text{
+        display: flex;
+        align-items: center;
+        gap: max(5px,.6vw);
+        margin-bottom: max(20px,1.5vw);
+        small{
+            font-size: max(15px,1.3vw);   
+        }
+        h5{
+            font-size: max(15px,1.3vw);
+            font-weight: 400;
+            color: #606060;
+        }
+        @media (max-width:1000px) {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+    }
+    .boxes-nearby{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        @media (max-width:1000px) {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: max(25px,7vw);
+        }
+        @media (max-width:450px) {
+            gap: max(20px,2vw);
+        }
+        .box-nearby{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            cursor: pointer;
+            gap: max(7px,.7vw);
+            width: max(190px,15vw);
+            height: max(110px,10vw);
+            border-radius: max(70px,7.90vw);
+            box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+            .icon-container{
+                width: max(40px,3.5vw);
+                height: max(40px,3.5vw);
+                background-color: var(--main-color);
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                svg{
+                    font-size: max(18px,1.5vw);
+                    color: #fff;
+                }
+            }
+            p, span{
+                font-size: max(13px,.8vw);
+                color: #202020;
+            }
+        }
+    }
+}

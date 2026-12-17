@@ -1,0 +1,272 @@
+.register-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 7.5%;
+  margin-bottom: 15%;
+  .left-register {
+    width: 50%;
+    padding-left: 5%;
+    h2 {
+      font-size: max(20px, 2.5vw);
+      font-weight: 300;
+      color: #232323;
+      margin-bottom: max(15px, 1vw);
+      width: 70%;
+    }
+    span {
+      font-size: max(13px, 1vw);
+      width: 50%;
+      display: flex;
+      font-weight: 300;
+      color: #4d4d4d;
+      margin-top: 20px;
+    }
+    .items1 {
+      display: flex;
+      align-items: flex-start;
+      flex-direction: column;
+      gap: max(20px, 1.5vw);
+      flex: 1;
+      margin-top: max(15px, 1vw);
+    }
+    .item1 {
+      display: flex;
+      align-items: center;
+      gap: max(10px, 0.7vw);
+      flex: 1;
+      p {
+        font-size: max(13px, 0.8vw);
+        color: #232323;
+      }
+      .icon1 {
+        content: url("../../../assets/Register/rating-svgrepo-com.png");
+        width: max(15px, 1.5vw);
+      }
+      .icon2 {
+        content: url("../../../assets/Register/forum-user-svgrepo-com.png");
+        width: max(15px, 1.5vw);
+      }
+      .icon3 {
+        content: url("../../../assets/Register/globe-svgrepo-com\ \(1\).png");
+        width: max(15px, 1.5vw);
+      }
+    }
+    .buttons {
+      display: flex;
+      align-items: center;
+      gap: max(6px, 0.7vw);
+      margin-top: max(15px, 2vw);
+      .button{
+        -webkit-animation: shake-bottom 0.8s cubic-bezier(0.770, 0.000, 0.175, 1.000) infinite both;
+        animation: shake-bottom .9s cubic-bezier(0.770, 0.000, 0.175, 1.000) infinite both;
+        &:hover{
+          -webkit-animation: shake-bottom 0.8s cubic-bezier(0.770, 0.000, 0.175, 1.000) both;
+        animation: shake-bottom 0.9s cubic-bezier(0.770, 0.000, 0.175, 1.000) both;
+        }
+      }
+      .btn1 {
+        background: #fff;
+        color: #4d4d4d;
+        border: 1px solid #4d4d4d;
+        font-size: max(12px, 0.85vw);
+        border-radius: max(20px, 1.5vw);
+        font-weight: 400;
+        padding: max(7px, 0.6vw) max(25px, 2vw) max(7px, 0.6vw);
+        overflow: hidden;
+      }
+    }
+  }
+  .right-registerr {
+    width: 50%;
+    position: relative;
+    width: fit-content;
+    .register-img1 {
+      content: url("../../../assets/Register/Path\ 10825.png");
+      width: max(200px, 40vw);
+      position: relative;
+    }
+    .register-img2 {
+      content: url("../../../assets/Register/halftone-sunburst-by-PhotoshopSupply.png");
+      position: absolute;
+      width: max(200px, 40vw);
+      top: 0;
+      @media (max-width: 1050px) {
+        top: 2%;
+      }
+    }
+    .register-img3 {
+      content: url("../../../assets/Register/Layer\ 1.png");
+      position: absolute;
+      width: max(100px, 30vw);
+      top: -5%;
+      margin-left: 5%;
+    }
+    .register-img4 {
+      content: url("../../../assets/Register/Layer\ 2.png");
+      position: absolute;
+      width: max(100px, 27vw);
+      top: 5%;
+      margin-left: 5.5%;
+    }
+  }
+}
+
+@media (max-width: 1000px) {
+  .register-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column-reverse;
+    gap: max(50px,8vw);
+    .left-register {
+      width: 100%;
+      .items1{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+      .item1{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        flex-direction: column;
+      }
+      h2{
+        width: 100%;
+        text-align: center;
+      }
+      span{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        width: 100%;
+      }
+      .buttons{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+    .right-registerr {
+      width: 100%;
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+      .register-img1 {
+        width: 60%;
+      }
+      .register-img2 {
+        width: 60%;
+        top: 0;
+      }
+      .register-img3 {
+        width: 45%;
+        margin-right: 7.5%;
+      }
+      .register-img4 {
+        content: url("../../../assets/Register/Layer\ 2.png");
+        width: 40%;
+        top: 5%;
+        margin-right:12%;
+      }
+    }
+  }
+}
+
+@media (max-width:500px) {
+    .register-container{
+        .right-registerr{
+            .register-img1 {
+                width: 70%;
+              }
+              .register-img2 {
+                width: 70%;
+                top: 0;
+              }
+              .register-img3 {
+                width: 50%;
+                margin-right: 7.5%;
+              }
+              .register-img4 {
+                content: url("../../../assets/Register/Layer\ 2.png");
+                width: 45%;
+                top: 5%;
+                margin-right:12%;
+              } 
+        }
+    }
+}
+
+
+
+@-webkit-keyframes shake-bottom {
+  0%,
+  100% {
+    -webkit-transform: rotate(0deg);
+            transform: rotate(0deg);
+    -webkit-transform-origin: 50% 100%;
+            transform-origin: 50% 100%;
+  }
+  10% {
+    -webkit-transform: rotate(2deg);
+            transform: rotate(2deg);
+  }
+  20%,
+  40%,
+  60% {
+    -webkit-transform: rotate(-4deg);
+            transform: rotate(-4deg);
+  }
+  30%,
+  50%,
+  70% {
+    -webkit-transform: rotate(4deg);
+            transform: rotate(4deg);
+  }
+  80% {
+    -webkit-transform: rotate(-2deg);
+            transform: rotate(-2deg);
+  }
+  90% {
+    -webkit-transform: rotate(2deg);
+            transform: rotate(2deg);
+  }
+}
+@keyframes shake-bottom {
+  0%,
+  100% {
+    -webkit-transform: rotate(0deg);
+            transform: rotate(0deg);
+    -webkit-transform-origin: 50% 100%;
+            transform-origin: 50% 100%;
+  }
+  10% {
+    -webkit-transform: rotate(2deg);
+            transform: rotate(2deg);
+  }
+  20%,
+  40%,
+  60% {
+    -webkit-transform: rotate(-4deg);
+            transform: rotate(-4deg);
+  }
+  30%,
+  50%,
+  70% {
+    -webkit-transform: rotate(4deg);
+            transform: rotate(4deg);
+  }
+  80% {
+    -webkit-transform: rotate(-2deg);
+            transform: rotate(-2deg);
+  }
+  90% {
+    -webkit-transform: rotate(2deg);
+            transform: rotate(2deg);
+  }
+}

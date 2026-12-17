@@ -1,0 +1,237 @@
+.mobile-nav .sidebar {
+  position: fixed;
+  background-color: #fff;
+  z-index: 110;
+  width: 300px;
+  max-width: 85%;
+  height: 100%;
+  min-height: 100vh;
+  overflow: auto;
+  top: 0;
+  left: 0;
+  animation: slideSidebar 0.3s linear;
+  .logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px max(15px, 1vw);
+    button {
+      display: flex;
+      color: #000;
+      background: none;
+      border: none;
+      font-size: max(20px, 3vw);
+      cursor: pointer;
+    }
+  }
+  .mobilenav {
+    h1 {
+      font-size: max(17px, 2.2vw);
+    }
+  }
+
+  .sidebar-link {
+    border-bottom: 1px solid #ddd;
+    &:hover .inner-sidebar-link {
+      border-left: 4px solid var(--main-color);
+    }
+  }
+  .inner-sidebar-link {
+    display: flex;
+    align-items: center;
+    padding: 15px 10px;
+
+    border-left: 4px solid transparent;
+    .link {
+      color: #222;
+      font-size: max(15px, 1.5vw);
+    }
+    button {
+      border: 0;
+      flex: 1;
+      display: flex;
+      justify-content: flex-end;
+      font-size: max(13px, 1vw);
+      background: none;
+      cursor: pointer;
+    }
+  }
+
+  .dropdown-link {
+    display: flex;
+    flex-direction: column;
+  }
+  .sidebar-title {
+    padding: max(10px, 1vw) max(10px, 3vw);
+    border-bottom: 1px solid #ddd;
+    h2 {
+      font-size: max(13px, 1.5vw);
+      color: #000;
+      font-weight: 400;
+    }
+    p {
+      font-size: max(10px, 1.2vw);
+      color: #222;
+      font-weight: 300;
+    }
+  }
+  .right-side-item {
+    padding: max(5px, 1vw) max(10px, 3.5vw);
+  }
+  .right .btn {
+    margin-top: max(10px, 1.5vw);
+  }
+  .right h5 {
+    color: #777;
+    width: fit-content;
+    max-width: 100%;
+    width: 90%;
+    text-transform: uppercase;
+    font-size: max(10px, 0.8vw);
+    padding: 10px max(5px, 2vw) max(10px, 0.5vw);
+    border-bottom: 1.5px solid #efefef;
+    font-weight: 500;
+    margin: 0 0 max(10px, 1vw) max(10px, 1vw);
+    cursor: pointer;
+  }
+  .right1 {
+    position: relative;
+    padding: 0 0 10px 0;
+    h5 {
+      color: #777;
+      width: fit-content;
+      max-width: 100%;
+      width: 90%;
+      text-transform: uppercase;
+      font-size: max(10px, 0.8vw);
+      padding: 10px max(5px, 2vw) max(10px, 0.5vw);
+      border-bottom: 1.5px solid #efefef;
+      font-weight: 500;
+      margin: 0 0 max(10px, 1vw) max(10px, 1vw);
+      cursor: pointer;
+    }
+  }
+  .all-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    position: absolute;
+    top: 95px;
+    left: max(50px, 4vw);
+    color: #fff;
+    width: 70%;
+    padding: 0 max(7px, 1vw);
+    h4 {
+      font-size: max(10px, 1vw);
+    }
+    span {
+      font-size: max(10px, 1vw);
+    }
+  }
+  .btn-mg {
+    padding: max(8px, 0.6vw) max(15px, 1.4vw) max(8.5px, 0.6vw);
+    border-radius: max(20px, 1.5vw);
+    font-size: max(10px, 0.7vw);
+    background: none;
+    border: 1px solid #fff;
+    color: #fff;
+  }
+  nav .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    .store {
+      display: flex;
+      align-items: center;
+      gap: max(7px, 0.7vw);
+      svg {
+        cursor: pointer;
+        font-size: max(15px, 1.2vw);
+      }
+    }
+  }
+  .btn {
+    font-size: max(13px, 1.5vw);
+    color: #000;
+  }
+  .first-button {
+    color: #000;
+    font-size: max(13px, 1.5vw);
+  }
+}
+.nav-icon1{
+  display: flex;
+  align-items: center;
+  gap: max(13px, 1.5vw);
+  padding: 10px max(15px, 1vw);
+}
+nav .nav-right-auth {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 15px max(15px, 1vw);
+  .store {
+    display: flex;
+    align-items: center;
+    gap: max(7px, 0.7vw);
+    svg {
+      cursor: pointer;
+      font-size: max(15px, 1.2vw);
+    }
+  }
+  .buttons {
+    display: flex;
+    align-items: center;
+    border-radius: max(20px, 1.5vw);
+    font-weight: 500;
+    padding: max(8px, 0.75vw) max(17.5px, 1.4vw) max(8.5px, 0.8vw);
+    overflow: hidden;
+    border: 1px solid #222;
+    .first-button {
+      font-size: max(13px, 1vw);
+      &:hover {
+        color: var(--main-color);
+      }
+    }
+    .btn {
+      font-size: max(13px, 1vw);
+      &:hover {
+        color: var(--main-color);
+      }
+    }
+  }
+  .first-button {
+    color: #222;
+    font-size: max(12.5px, 0.9vw);
+  }
+}
+.mobile-nav .backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #000;
+  width: 100%;
+  height: 100%;
+  opacity: 0.75;
+  z-index: 100;
+}
+
+@keyframes slideSidebar {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@media (min-width: 1025px) {
+  .mobile-nav .sidebar {
+    display: none;
+  }
+  .mobile-nav .backdrop {
+    display: none;
+  }
+}

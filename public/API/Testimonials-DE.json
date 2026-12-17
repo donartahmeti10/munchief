@@ -1,0 +1,166 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Testimonials/icon2.webp",
+        "name": "Jonathan Majors",
+        "place": "Belle Vue",
+        "comment":"Belle Vue hat mir den besten Lachs serviert, den ich je in meinem Leben hatte.",
+        "img": "/Images/Menu/image6.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Antworten",
+        "button":"Mehr anzeigen"
+      },
+      {
+        "icon": "/Images/Testimonials/icon1.webp",
+        "name": "Andy Rashad",
+        "place": "Hazelwoods",
+        "comment":"Ich habe bei Hazelwoods eine Käsekuchen bestellt und oh mein Gott, ich kann es kaum erwarten, wieder dorthin zu gehen.",
+        "img": "/Images/Menu/image7.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Antworten",
+        "button":"Mehr anzeigen"
+      },
+      {
+        "icon": "/Images/Testimonials/icon4.webp",
+        "name": "Emma Stones",
+        "place": "Daria Anne",
+        "comment":"Ich habe die spezielle Quatro-Pizza probiert, die sie servieren, und sie war exquisit, das hätte ich nicht gedacht...",
+        "img": "/Images/Menu/image5.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Antworten",
+        "button":"Mehr anzeigen"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Testimonials/icon2.webp",
+        "name": "Jonathan Majors",
+        "place": "Belle Vue",
+        "comment":"Belle Vue hat mir den besten Lachs serviert, den ich je in meinem Leben hatte.",
+        "img": "/Images/Menu/image6.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Antworten",
+        "button":"Mehr anzeigen"
+      },
+      {
+        "icon": "/Images/Testimonials/icon1.webp",
+        "name": "Andy Rashad",
+        "place": "Hazelwoods",
+        "comment":"Ich habe bei Hazelwoods eine Käsekuchen bestellt und oh mein Gott, ich kann es kaum erwarten, wieder dorthin zu gehen.",
+        "img": "/Images/Menu/image7.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Antworten",
+        "button":"Mehr anzeigen"
+      },
+      {
+        "icon": "/Images/Testimonials/icon4.webp",
+        "name": "Emma Stones",
+        "place": "Daria Anne",
+        "comment":"Ich habe die spezielle Quatro-Pizza probiert, die sie servieren, und sie war exquisit, das hätte ich nicht gedacht...",
+        "img": "/Images/Menu/image5.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Antworten",
+        "button":"Mehr anzeigen"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Testimonials/icon2.webp",
+        "name": "Jonathan Majors",
+        "place": "Belle Vue",
+        "comment":"Belle Vue hat mir den besten Lachs serviert, den ich je in meinem Leben hatte.",
+        "img": "/Images/Menu/image6.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Antworten",
+        "button":"Mehr anzeigen"
+      },
+      {
+        "icon": "/Images/Testimonials/icon1.webp",
+        "name": "Andy Rashad",
+        "place": "Hazelwoods",
+        "comment":"Ich habe bei Hazelwoods eine Käsekuchen bestellt und oh mein Gott, ich kann es kaum erwarten, wieder dorthin zu gehen.",
+        "img": "/Images/Menu/image7.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Antworten",
+        "button":"Mehr anzeigen"
+      },
+      {
+        "icon": "/Images/Testimonials/icon4.webp",
+        "name": "Emma Stones",
+        "place": "Daria Anne",
+        "comment":"Ich habe die spezielle Quatro-Pizza probiert, die sie servieren, und sie war exquisit, das hätte ich nicht gedacht...",
+        "img": "/Images/Menu/image5.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Antworten",
+        "button":"Mehr anzeigen"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Testimonials/icon2.webp",
+        "name": "Jonathan Majors",
+        "place": "Belle Vue",
+        "comment":"Belle Vue hat mir den besten Lachs serviert, den ich je in meinem Leben hatte.",
+        "img": "/Images/Menu/image6.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Antworten",
+        "button":"Mehr anzeigen"
+      },
+      {
+        "icon": "/Images/Testimonials/icon1.webp",
+        "name": "Andy Rashad",
+        "place": "Hazelwoods",
+        "comment":"Ich habe bei Hazelwoods eine Käsekuchen bestellt und oh mein Gott, ich kann es kaum erwarten, wieder dorthin zu gehen.",
+        "img": "/Images/Menu/image7.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Antworten",
+        "button":"Mehr anzeigen"
+      },
+      {
+        "icon": "/Images/Testimonials/icon4.webp",
+        "name": "Emma Stones",
+        "place": "Daria Anne",
+        "comment":"Ich habe die spezielle Quatro-Pizza probiert, die sie servieren, und sie war exquisit, das hätte ich nicht gedacht...",
+        "img": "/Images/Menu/image5.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Antworten",
+        "button":"Mehr anzeigen"
+      }
+    ]
+  }
+]

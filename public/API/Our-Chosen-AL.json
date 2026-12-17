@@ -1,0 +1,279 @@
+[
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image1.webp",
+          "title": "Sallatë Caesar",
+          "price": "12$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image2.webp",
+          "title": "Steak Verë",
+          "price": "15$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image3.webp",
+          "title": "Pasta me Hudhër",
+          "price": "8$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image4.webp",
+          "title": "Hamburger i Madh",
+          "price": "4$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image5.webp",
+          "title": "Pica Quatro",
+          "price": "7$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image6.webp",
+          "title": "Salmon Limoni",
+          "price": "10$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image7.webp",
+          "title": "Cheesecake i Kuq",
+          "price": "5$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image8.webp",
+          "title": "Tortë Qokollade",
+          "price": "5$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image1.webp",
+          "title": "Salatë Caesar",
+          "price": "12$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image2.webp",
+          "title": "Steak Verë",
+          "price": "15$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image3.webp",
+          "title": "Pasta me Hudhër",
+          "price": "8$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image4.webp",
+          "title": "Burger i Madh",
+          "price": "4$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image5.webp",
+          "title": "Pica Quatro",
+          "price": "7$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image6.webp",
+          "title": "Salmon Limoni",
+          "price": "10$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image7.webp",
+          "title": "Cheesecake i Kuq",
+          "price": "5$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image8.webp",
+          "title": "Tortë Shokolade",
+          "price": "5$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image1.webp",
+          "title": "Salatë Caesar",
+          "price": "12$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image2.webp",
+          "title": "Steak Verë",
+          "price": "15$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image3.webp",
+          "title": "Pasta me Hudhër",
+          "price": "8$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image4.webp",
+          "title": "Burger i Madh",
+          "price": "4$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image5.webp",
+          "title": "Pica Quatro",
+          "price": "7$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image6.webp",
+          "title": "Salmon Limoni",
+          "price": "10$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image7.webp",
+          "title": "Cheesecake i Kuq",
+          "price": "5$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image8.webp",
+          "title": "Tortë Shokolade",
+          "price": "5$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Menu/image1.webp",
+          "title": "Salatë Caesar",
+          "price": "12$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image2.webp",
+          "title": "Steak Verë",
+          "price": "15$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image3.webp",
+          "title": "Pasta me Hudhër",
+          "price": "8$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image4.webp",
+          "title": "Burger i Madh",
+          "price": "4$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image5.webp",
+          "title": "Pica Quatro",
+          "price": "7$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image6.webp",
+          "title": "Salmon Limoni",
+          "price": "10$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image7.webp",
+          "title": "Cheesecake i Kuq",
+          "price": "5$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        },
+        {
+          "img": "/Images/Menu/image8.webp",
+          "title": "Tortë Shokolade",
+          "price": "5$",
+          "served": "Shërbehet me patate të skuqura + pije",
+          "choice": "Zgjedhja e: Koka, Fanta, Sprite, Përmirëso patatet në versionin e madh, Shtoni flluskën e whopper...",
+          "button": "Shto"
+        }
+      ]
+    }
+  ]
+  

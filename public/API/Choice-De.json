@@ -1,0 +1,48 @@
+[
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Choice/fries1.webp",
+          "title": "Pommes Frites",
+          "price": "+ 1,00 $"
+        },
+        {
+          "img": "/Images/Choice/fries2.webp",
+          "title": "Kartoffel-Pommes",
+          "price": "+ 1,00 $"
+        },
+        {
+          "img": "/Images/Choice/fries3.webp",
+          "title": "Steak-Frites",
+          "price": "+ 1,00 $"
+        },
+        {
+          "img": "/Images/Choice/fries4.webp",
+          "title": "Stapel-Pommes",
+          "price": "+ 1,00 $"
+        },
+        {
+          "img": "/Images/Choice/fries5.webp",
+          "title": "Äpfel",
+          "price": "+ 1,00 $"
+        },
+        {
+          "img": "/Images/Choice/fries6.webp",
+          "title": "Kettle Chips",
+          "price": "+ 1,00 $"
+        },
+        {
+          "img": "/Images/Choice/fries7.webp",
+          "title": "Chilis",
+          "price": "+ 1,00 $"
+        },
+        {
+          "img": "/Images/Choice/fries8.webp",
+          "title": "Zwiebelringe",
+          "price": "+ 1,00 $"
+        }
+      ]
+    }
+  ]
+  

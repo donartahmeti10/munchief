@@ -1,0 +1,149 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Newest/image1.webp",
+        "user": "NEU",
+        "title": "Foster Eat",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Newest/image2.webp",
+        "user": "NEU",
+        "title": "Guthers",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Newest/image3.webp",
+        "user": "NEU",
+        "title": "Duboses",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Newest/image4.webp",
+        "user": "NEU",
+        "title": "B Edler",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Newest/image1.webp",
+        "user": "NEU",
+        "title": "Foster Eat",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Newest/image2.webp",
+        "user": "NEU",
+        "title": "Guthers",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Newest/image3.webp",
+        "user": "NEU",
+        "title": "Duboses",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Newest/image4.webp",
+        "user": "NEU",
+        "title": "B Edler",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Newest/image1.webp",
+        "user": "NEU",
+        "title": "Foster Eat",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Newest/image2.webp",
+        "user": "NEU",
+        "title": "Guthers",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Newest/image3.webp",
+        "user": "NEU",
+        "title": "Duboses",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Newest/image4.webp",
+        "user": "NEU",
+        "title": "B Edler",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      }
+    ]
+  }
+]

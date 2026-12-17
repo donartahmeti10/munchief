@@ -1,0 +1,43 @@
+[
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/City/city1.webp",
+          "title": "Restaurants",
+          "place": "Los Angeles",
+          "button": "Mehr erfahren"
+        },
+        {
+          "img": "/Images/City/city2.webp",
+          "title": "Restaurants",
+          "place": "Tokio",
+          "button": "Mehr erfahren"
+        },
+        {
+          "img": "/Images/City/city3.webp",
+          "title": "Restaurants",
+          "place": "Paris",
+          "button": "Mehr erfahren"
+        },
+        {
+          "img": "/Images/City/city4.webp",
+          "title": "Restaurants",
+          "place": "Mailand",
+          "button": "Mehr erfahren"
+        },
+        {
+          "img": "/Images/City/city5.webp",
+          "title": "Restaurants",
+          "place": "Tirana",
+          "button": "Mehr erfahren"
+        },
+        {
+          "img": "/Images/City/city6.webp",
+          "title": "Restaurants",
+          "place": "Athen",
+          "button": "Mehr erfahren"
+        }
+      ]
+    }
+  ]

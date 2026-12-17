@@ -1,0 +1,278 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Menu/image1.webp",
+        "title": "Caesar Salad",
+        "price": "12$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image2.webp",
+        "title": "Wine Steak",
+        "price": "15$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image3.webp",
+        "title": "Garlic Pasta",
+        "price": "8$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image4.webp",
+        "title": "Big Burger",
+        "price": "4$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image5.webp",
+        "title": "Quatro Pizza",
+        "price": "7$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image6.webp",
+        "title": "Lemon Salmon",
+        "price": "10$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image7.webp",
+        "title": "Red Cheesecake",
+        "price": "5$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image8.webp",
+        "title": "Chocolate Cake",
+        "price": "5$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Menu/image1.webp",
+        "title": "Caesar Salad",
+        "price": "12$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image2.webp",
+        "title": "Wine Steak",
+        "price": "15$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image3.webp",
+        "title": "Garlic Pasta",
+        "price": "8$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image4.webp",
+        "title": "Big Burger",
+        "price": "4$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image5.webp",
+        "title": "Quatro Pizza",
+        "price": "7$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image6.webp",
+        "title": "Lemon Salmon",
+        "price": "10$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image7.webp",
+        "title": "Red Cheesecake",
+        "price": "5$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image8.webp",
+        "title": "Chocolate Cake",
+        "price": "5$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Menu/image1.webp",
+        "title": "Caesar Salad",
+        "price": "12$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image2.webp",
+        "title": "Wine Steak",
+        "price": "15$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image3.webp",
+        "title": "Garlic Pasta",
+        "price": "8$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image4.webp",
+        "title": "Big Burger",
+        "price": "4$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image5.webp",
+        "title": "Quatro Pizza",
+        "price": "7$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image6.webp",
+        "title": "Lemon Salmon",
+        "price": "10$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image7.webp",
+        "title": "Red Cheesecake",
+        "price": "5$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image8.webp",
+        "title": "Chocolate Cake",
+        "price": "5$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Menu/image1.webp",
+        "title": "Caesar Salad",
+        "price": "12$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image2.webp",
+        "title": "Wine Steak",
+        "price": "15$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image3.webp",
+        "title": "Garlic Pasta",
+        "price": "8$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image4.webp",
+        "title": "Big Burger",
+        "price": "4$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image5.webp",
+        "title": "Quatro Pizza",
+        "price": "7$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image6.webp",
+        "title": "Lemon Salmon",
+        "price": "10$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image7.webp",
+        "title": "Red Cheesecake",
+        "price": "5$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      },
+      {
+        "img": "/Images/Menu/image8.webp",
+        "title": "Chocolate Cake",
+        "price": "5$",
+        "served": "Served with fries + drink",
+        "choice": "Choice of: Coke, Fanta, Sprite, Upgrade to large  fries, Add whopper patty...",
+        "button": "Add"
+      }
+    ]
+  }
+]

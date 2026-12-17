@@ -1,0 +1,228 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Menu/image1.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Caesar Salad",
+        "price": "12.49",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image2.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Wine Steak",
+        "price": "14.99",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image3.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Garlic Pasta",
+        "price": "7.99",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image4.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Big Burger",
+        "price": "3.49",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image5.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Quatro Pizza",
+        "price": "6.99",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image6.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Lemon Salmon",
+        "price": "9.99",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image7.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Red Cheesecake",
+        "price": "4.99",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image8.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Choco Cheesecake",
+        "price": "4.49",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image9.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Beef Burger",
+        "price": "6.99",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image10.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Cheese Sandwich",
+        "price": "6.99",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image11.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Pepperoni Pizza",
+        "price": "6.99",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image12.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Chocolate Cake",
+        "price": "6.99",
+        "order": "Order Now"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Menu/image4.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Big Burger",
+        "price": "3.49",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image9.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Beef Burger",
+        "price": "6.99",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image10.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Cheese Sandwich",
+        "price": "6.99",
+        "order": "Order Now"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Menu/image1.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Caesar Salad",
+        "price": "12.49",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image3.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Garlic Pasta",
+        "price": "7.99",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image10.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Cheese Sandwich",
+        "price": "6.99",
+        "order": "Order Now"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Menu/image5.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Quatro Pizza",
+        "price": "6.99",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image6.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Lemon Salmon",
+        "price": "9.99",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image11.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Pepperoni Pizza",
+        "price": "6.99",
+        "order": "Order Now"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Menu/image2.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Wine Steak",
+        "price": "14.99",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image4.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Big Burger",
+        "price": "3.49",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image6.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Lemon Salmon",
+        "price": "9.99",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image9.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Beef Burger",
+        "price": "6.99",
+        "order": "Order Now"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Menu/image7.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Red Cheesecake",
+        "price": "4.99",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image8.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Choco Cheesecake",
+        "price": "4.49",
+        "order": "Order Now"
+      },
+      {
+        "img": "/Images/Menu/image12.webp",
+        "shadow": "/Images/Menu/shadow.webp",
+        "title": "Chocolate Cake",
+        "price": "6.99",
+        "order": "Order Now"
+      }
+    ]
+  }
+]

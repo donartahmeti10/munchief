@@ -1,0 +1,113 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/cake1.webp",
+        "title": "BROWNIE ÇOKOLLATË",
+        "price": "$2.50",
+        "content": "Salcë Guac e maruar në shtëpi, proshutë e tymosur me drurë, Provolone, turshi, domate dhe majonezë.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO SHTESË"
+      },
+      {
+        "img": "/Images/Burgers/cake2.webp",
+        "title": "UNAZA KANELLE",
+        "price": "$2.00",
+        "content": "Tetë rrathë kruasani me kanellë dhe sheqer të shërbyera me karamel dhe fudge.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO SHTESË"
+      },
+      {
+        "img": "/Images/Burgers/cake3.webp",
+        "title": "PITA E LARTË MALORE",
+        "price": "$3.00",
+        "content": "Akullore qokollade dhe vanilje, e shtresuar me biskota OREO®, fudge, karamelë dhe shllag.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO SHTESË"
+      },
+      {
+        "img": "/Images/Burgers/cake4.webp",
+        "title": "MILKSHAKE I PREFERUAR",
+        "price": "$1.50",
+        "content": "Salcë Guac e maruar në shtëpi, proshutë e tymosur me drurë, Provolone, turshi, domate dhe majonezë.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO SHTESË"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/cake1.webp",
+        "title": "BROWNIE ÇOKOLLATË",
+        "price": "$2.50",
+        "content": "Salcë Guac e maruar në shtëpi, proshutë e tymosur me drurë, Provolone, turshi, domate dhe majonezë.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO SHTESË"
+      },
+      {
+        "img": "/Images/Burgers/cake2.webp",
+        "title": "UNAZA KANELLE",
+        "price": "$2.00",
+        "content": "Tetë rrathë kruasani me kanellë dhe sheqer të shërbyera me karamel dhe fudge.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO SHTESË"
+      },
+      {
+        "img": "/Images/Burgers/cake3.webp",
+        "title": "PITA E LARTË MALORE",
+        "price": "$3.00",
+        "content": "Akullore qokollade dhe vanilje, e shtresuar me biskota OREO®, fudge, karamelë dhe shllag.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO SHTESË"
+      },
+      {
+        "img": "/Images/Burgers/cake4.webp",
+        "title": "MILKSHAKE I PREFERUAR",
+        "price": "$1.50",
+        "content": "Salcë Guac e maruar në shtëpi, proshutë e tymosur me drurë, Provolone, turshi, domate dhe majonezë.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO SHTESË"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/cake1.webp",
+        "title": "BROWNIE ÇOKOLLATË",
+        "price": "$2.50",
+        "content": "Salcë Guac e maruar në shtëpi, proshutë e tymosur me drurë, Provolone, turshi, domate dhe majonezë.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO SHTESË"
+      },
+      {
+        "img": "/Images/Burgers/cake2.webp",
+        "title": "UNAZA KANELLE",
+        "price": "$2.00",
+        "content": "Tetë rrathë kruasani me kanellë dhe sheqer të shërbyera me karamel dhe fudge.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO SHTESË"
+      },
+      {
+        "img": "/Images/Burgers/cake3.webp",
+        "title": "PITA E LARTË MALORE",
+        "price": "$3.00",
+        "content": "Akullore qokollade dhe vanilje, e shtresuar me biskota OREO®, fudge, karamelë dhe shllag.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO SHTESË"
+      },
+      {
+        "img": "/Images/Burgers/cake4.webp",
+        "title": "MILKSHAKE I PREFERUAR",
+        "price": "$1.50",
+        "content": "Salcë Guac e maruar në shtëpi, proshutë e tymosur me drurë, Provolone, turshi, domate dhe majonezë.",
+        "button": "Shto në Shportë",
+        "button2": "SHTO SHTESË"
+      }
+    ]
+  }
+]

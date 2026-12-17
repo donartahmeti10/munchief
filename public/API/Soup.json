@@ -1,0 +1,114 @@
+[
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/salad1.webp",
+          "title": "AVO-COBB-O",
+          "price": "$4.00",
+          "content": "Grilled chicken breast, hardwood-smoked bacon, Bleu cheese crumbles, hard-boiled eggs, tomatoes.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/salad2.webp",
+          "title": "HOUSE SALAD",
+          "price": "$3.50",
+          "content": "Chicken, bell peppers, kidney beans and authentic spices. Topped with Cheddar and sour cream.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/salad3.webp",
+          "title": "CRISPY CHICKEN",
+          "price": "$3.50",
+          "content": "Chicken tenders, hard-boiled eggs, hardwood-smoked bacon crumbles, tomatoes and  croutons.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/salad4.webp",
+          "title": "CHICKEN TORTILLA",
+          "price": "$3.00",
+          "content": "Chicken, bell peppers, kidney beans and authentic spices. Topped with Cheddar and sour cream.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/salad1.webp",
+          "title": "AVO-COBB-O",
+          "price": "$4.00",
+          "content": "Grilled chicken breast, hardwood-smoked bacon, Bleu cheese crumbles, hard-boiled eggs, tomatoes.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/salad2.webp",
+          "title": "HOUSE SALAD",
+          "price": "$3.50",
+          "content": "Chicken, bell peppers, kidney beans and authentic spices. Topped with Cheddar and sour cream.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/salad3.webp",
+          "title": "CRISPY CHICKEN",
+          "price": "$3.50",
+          "content": "Chicken tenders, hard-boiled eggs, hardwood-smoked bacon crumbles, tomatoes and  croutons.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/salad4.webp",
+          "title": "CHICKEN TORTILLA",
+          "price": "$3.00",
+          "content": "Chicken, bell peppers, kidney beans and authentic spices. Topped with Cheddar and sour cream.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/salad1.webp",
+          "title": "AVO-COBB-O",
+          "price": "$4.00",
+          "content": "Grilled chicken breast, hardwood-smoked bacon, Bleu cheese crumbles, hard-boiled eggs, tomatoes.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/salad2.webp",
+          "title": "HOUSE SALAD",
+          "price": "$3.50",
+          "content": "Chicken, bell peppers, kidney beans and authentic spices. Topped with Cheddar and sour cream.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/salad3.webp",
+          "title": "CRISPY CHICKEN",
+          "price": "$3.50",
+          "content": "Chicken tenders, hard-boiled eggs, hardwood-smoked bacon crumbles, tomatoes and  croutons.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/salad4.webp",
+          "title": "CHICKEN TORTILLA",
+          "price": "$3.00",
+          "content": "Chicken, bell peppers, kidney beans and authentic spices. Topped with Cheddar and sour cream.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        }
+      ]
+    }
+  ]
+  

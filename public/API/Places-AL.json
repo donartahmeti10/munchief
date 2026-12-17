@@ -1,0 +1,247 @@
+[
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Rest/img1.webp",
+          "title": "Jonathan Borba",
+          "served": "Massachusetts",
+          "choice": "2226 Locust Street",
+          "button": "Kontrollo Menunë"
+                },
+        {
+          "img": "/Images/Rest/img2.webp",
+          "title": "Rachel Claire",
+          "served": "California",
+          "choice": "4453 Williams Avenue",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img3.webp",
+          "title": "Bella Vue",
+          "served": "California",
+          "choice": "4081 Black Oak Hollow Road",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img4.webp",
+          "title": "Daria Anne",
+          "served": "North Carolina",
+          "choice": "3824 Birch Street",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img5.webp",
+          "title": "Elli Boujee",
+          "served": "Maryland",
+          "choice": "3645 Woodhill Avenue",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img6.webp",
+          "title": "Hazelwoods",
+          "served": "Indiana",
+          "choice": "2366 Ottis Street",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img7.webp",
+          "title": "Seb Conman",
+          "served": "California",
+          "choice": "1989 Glendale Avenue",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img8.webp",
+          "title": "Flippovskaya",
+          "served": "Connecticut",
+          "choice": "688 Raoul Wallenberg Place",
+          "button": "Kontrollo Menunë"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Rest/img1.webp",
+          "title": "Jonathan Borba",
+          "served": "Massachusetts",
+          "choice": "2226 Locust Street",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img2.webp",
+          "title": "Rachel Claire",
+          "served": "California",
+          "choice": "4453 Williams Avenue",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img3.webp",
+          "title": "Bella Vue",
+          "served": "California",
+          "choice": "4081 Black Oak Hollow Road",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img4.webp",
+          "title": "Daria Anne",
+          "served": "North Carolina",
+          "choice": "3824 Birch Street",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img5.webp",
+          "title": "Elli Boujee",
+          "served": "Maryland",
+          "choice": "3645 Woodhill Avenue",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img6.webp",
+          "title": "Hazelwoods",
+          "served": "Indiana",
+          "choice": "2366 Ottis Street",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img7.webp",
+          "title": "Seb Conman",
+          "served": "California",
+          "choice": "1989 Glendale Avenue",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img8.webp",
+          "title": "Flippovskaya",
+          "served": "Connecticut",
+          "choice": "688 Raoul Wallenberg Place",
+          "button": "Kontrollo Menunë"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Rest/img1.webp",
+          "title": "Jonathan Borba",
+          "served": "Massachusetts",
+          "choice": "2226 Locust Street",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img2.webp",
+          "title": "Rachel Claire",
+          "served": "California",
+          "choice": "4453 Williams Avenue",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img3.webp",
+          "title": "Bella Vue",
+          "served": "California",
+          "choice": "4081 Black Oak Hollow Road",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img4.webp",
+          "title": "Daria Anne",
+          "served": "North Carolina",
+          "choice": "3824 Birch Street",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img5.webp",
+          "title": "Elli Boujee",
+          "served": "Maryland",
+          "choice": "3645 Woodhill Avenue",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img6.webp",
+          "title": "Hazelwoods",
+          "served": "Indiana",
+          "choice": "2366 Ottis Street",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img7.webp",
+          "title": "Seb Conman",
+          "served": "California",
+          "choice": "1989 Glendale Avenue",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img8.webp",
+          "title": "Flippovskaya",
+          "served": "Connecticut",
+          "choice": "688 Raoul Wallenberg Place",
+          "button": "Kontrollo Menunë"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Rest/img1.webp",
+          "title": "Jonathan Borba",
+          "served": "Massachusetts",
+          "choice": "2226 Locust Street",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img2.webp",
+          "title": "Rachel Claire",
+          "served": "California",
+          "choice": "4453 Williams Avenue",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img3.webp",
+          "title": "Bella Vue",
+          "served": "California",
+          "choice": "4081 Black Oak Hollow Road",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img4.webp",
+          "title": "Daria Anne",
+          "served": "North Carolina",
+          "choice": "3824 Birch Street",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img5.webp",
+          "title": "Elli Boujee",
+          "served": "Maryland",
+          "choice": "3645 Woodhill Avenue",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img6.webp",
+          "title": "Hazelwoods",
+          "served": "Indiana",
+          "choice": "2366 Ottis Street",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img7.webp",
+          "title": "Seb Conman",
+          "served": "California",
+          "choice": "1989 Glendale Avenue",
+          "button": "Kontrollo Menunë"
+        },
+        {
+          "img": "/Images/Rest/img8.webp",
+          "title": "Flippovskaya",
+          "served": "Connecticut",
+          "choice": "688 Raoul Wallenberg Place",
+          "button": "Kontrollo Menunë"
+        }
+      ]
+    }
+  ]
+  

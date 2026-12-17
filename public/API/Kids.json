@@ -1,0 +1,114 @@
+[
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/kids1.webp",
+          "title": "RED'S CHEESE BURGER",
+          "price": "$2.00",
+          "content": "Beef, grilled chicken, turkey, veggie patty with American cheese and lettuce and tomatoes.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/kids2.webp",
+          "title": "CORN DOGGIES",
+          "price": "$2.00",
+          "content": "Bite-sized strips of grilled chicken breast with a side of dipping sauce.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/kids3.webp",
+          "title": "GRILLED CHICKEN",
+          "price": "$2.50",
+          "content": "Bite-sized strips of grilled chicken breast with a side of dipping sauce.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/kids4.webp",
+          "title": "MAC IT YOURS",
+          "price": "$2.00",
+          "content": "Beef, grilled chicken, turkey, veggie patty with American cheese and lettuce and tomatoes",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/kids1.webp",
+          "title": "RED'S CHEESE BURGER",
+          "price": "$2.00",
+          "content": "Beef, grilled chicken, turkey, veggie patty with American cheese and lettuce and tomatoes.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/kids2.webp",
+          "title": "CORN DOGGIES",
+          "price": "$2.00",
+          "content": "Bite-sized strips of grilled chicken breast with a side of dipping sauce.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/kids3.webp",
+          "title": "GRILLED CHICKEN",
+          "price": "$2.50",
+          "content": "Bite-sized strips of grilled chicken breast with a side of dipping sauce.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/kids4.webp",
+          "title": "MAC IT YOURS",
+          "price": "$2.00",
+          "content": "Beef, grilled chicken, turkey, veggie patty with American cheese and lettuce and tomatoes",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        }
+      ]
+    },
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Burgers/kids1.webp",
+          "title": "RED'S CHEESE BURGER",
+          "price": "$2.00",
+          "content": "Beef, grilled chicken, turkey, veggie patty with American cheese and lettuce and tomatoes.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/kids2.webp",
+          "title": "CORN DOGGIES",
+          "price": "$2.00",
+          "content": "Bite-sized strips of grilled chicken breast with a side of dipping sauce.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/kids3.webp",
+          "title": "GRILLED CHICKEN",
+          "price": "$2.50",
+          "content": "Bite-sized strips of grilled chicken breast with a side of dipping sauce.",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        },
+        {
+          "img": "/Images/Burgers/kids4.webp",
+          "title": "MAC IT YOURS",
+          "price": "$2.00",
+          "content": "Beef, grilled chicken, turkey, veggie patty with American cheese and lettuce and tomatoes",
+          "button": "Add To Cart",
+          "button2": "ADD EXTRA"
+        }
+      ]
+    }
+  ]
+  

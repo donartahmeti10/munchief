@@ -1,0 +1,48 @@
+[
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/Choice/fries1.webp",
+          "title": "Patate të skuqura",
+          "price": "+ 1,00 $"
+        },
+        {
+          "img": "/Images/Choice/fries2.webp",
+          "title": "Patate të skuqura",
+          "price": "+ 1,00 $"
+        },
+        {
+          "img": "/Images/Choice/fries3.webp",
+          "title": "Patate me mish",
+          "price": "+ 1,00 $"
+        },
+        {
+          "img": "/Images/Choice/fries4.webp",
+          "title": "Patate të skuqura në kripë",
+          "price": "+ 1,00 $"
+        },
+        {
+          "img": "/Images/Choice/fries5.webp",
+          "title": "Mollë",
+          "price": "+ 1,00 $"
+        },
+        {
+          "img": "/Images/Choice/fries6.webp",
+          "title": "Patatina Kettle",
+          "price": "+ 1,00 $"
+        },
+        {
+          "img": "/Images/Choice/fries7.webp",
+          "title": "Piperka të skuqura",
+          "price": "+ 1,00 $"
+        },
+        {
+          "img": "/Images/Choice/fries8.webp",
+          "title": "Rrath qepësh",
+          "price": "+ 1,00 $"
+        }
+      ]
+    }
+  ]
+  

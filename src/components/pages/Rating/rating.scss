@@ -1,0 +1,137 @@
+.rating-container {
+  position: relative;
+  padding: 0 25%;
+  text-align: center;
+  margin: max(50px,5vw) 0;
+  @media (max-width: 1400px) {
+    padding: 0 15%;
+  }
+  @media (max-width: 1000px) {
+    padding: 0 5%;
+  }
+  @media (max-width: 600px) {
+    padding: 0 2.5%;
+  }
+  .button{
+    border: none;
+    margin-top: max(30px,4vw);
+  }
+  h1 {
+    font-size: max(20px, 2vw);
+    font-weight: 400;
+    color: #232323;
+    margin-bottom: max(6px, 0.5vw);
+  }
+  span {
+    font-size: max(13px, 1vw);
+    color: #4d4d4d;
+  }
+  .wrapper {
+    width: 75%;
+    padding: 5% 2.5%;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px,
+      rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+    margin-bottom: 5%;
+    border-radius: max(15px, 2vw);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    margin-top: max(20px, 2vw);
+    cursor: pointer;
+    @media (max-width: 1000px) {
+      width: 90%;
+    }
+    @media (max-width: 600px) {
+        width: 95%;
+      }
+    h2 {
+      font-size: max(15px, 1.2vw);
+      font-weight: 400;
+      color: #4a2500;
+    }
+    p {
+      font-size: max(13px, 1vw);
+      font-weight: 300;
+      color: #4e4468;
+      margin: max(10px, 1vw) 0;
+    }
+
+    svg {
+      color: #f77f00;
+      font-size: max(13px, 1vw);
+    }
+  }
+  .stars{
+    -webkit-animation: blink-2 1.5s infinite both;
+	        animation: blink-2 1.5s infinite both;
+  }
+  .rec-pagination {
+    display: flex;
+  }
+  .rec-pagination {
+    justify-content: center;
+    display: flex;
+    width: 100%;
+    padding-left: 1%;
+  }
+  .rec-dot {
+    width: max(17.5px, 1.35vw) !important;
+    height: max(4px, 0.3vw) !important;
+    border-radius: max(3px, 0.25vw) !important;
+    margin: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: #bbb !important;
+    margin: 0 max(3px, 0.2vw) !important;
+    &:hover,
+    &:active,
+    &:focus {
+      background: var(--main-color) !important;
+    }
+  }
+  .rec-dot_active {
+    background: var(--main-color) !important;
+    width: max(25px, 2.25vw) !important;
+  }
+  .rec-arrow {
+    background-color: transparent !important;
+    width: max(50px, 3.5vw) !important;
+    height: max(50px, 3.5vw) !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border: 1.5px solid #4a2500 !important;
+    color: #4a2500 !important;
+    @media (max-width: 600px) {
+      display: none !important;
+    }
+  }
+}
+
+
+
+@-webkit-keyframes blink-2 {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes blink-2 {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+  100% {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,113 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/burger1.webp",
+        "title": "CALIFORNIA CHICKEN",
+        "price": "$3.50",
+        "content": "House-made guac, hardwood-smoked bacon, Provolone, pickles, lettuce, tomatoes and mayo.",
+        "button": "Add To Cart",
+        "button2": "ADD EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/burger2.webp",
+        "title": "BLACK AND BLEU",
+        "price": "$3.00",
+        "content": "Sautéed and blackened portobello mushrooms, caramelized onions, creamy cheese sauce.",
+        "button": "Add To Cart",
+        "button2": "ADD EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/burger3.webp",
+        "title": "CHICKEN BURGER",
+        "price": "$2.50",
+        "content": "House-made guac, hardwood-smoked bacon, Provolone, pickles, lettuce, tomatoes and mayo.",
+        "button": "Add To Cart",
+        "button2": "ADD EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/burger4.webp",
+        "title": "VEGAN BURGER",
+        "price": "$3.50",
+        "content": "Ancient-grain-and-quinoa veggie patty with house-made salsa, fresh avocado slices and lettuce..",
+        "button": "Add To Cart",
+        "button2": "ADD EXTRA"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/burger1.webp",
+        "title": "CALIFORNIA CHICKEN",
+        "price": "$3.50",
+        "content": "House-made guac, hardwood-smoked bacon, Provolone, pickles, lettuce, tomatoes and mayo.",
+        "button": "Add To Cart",
+        "button2": "ADD EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/burger2.webp",
+        "title": "BLACK AND BLEU",
+        "price": "$3.00",
+        "content": "Sautéed and blackened portobello mushrooms, caramelized onions, creamy cheese sauce.",
+        "button": "Add To Cart",
+        "button2": "ADD EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/burger3.webp",
+        "title": "CHICKEN BURGER",
+        "price": "$2.50",
+        "content": "House-made guac, hardwood-smoked bacon, Provolone, pickles, lettuce, tomatoes and mayo.",
+        "button": "Add To Cart",
+        "button2": "ADD EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/burger4.webp",
+        "title": "VEGAN BURGER",
+        "price": "$3.50",
+        "content": "Ancient-grain-and-quinoa veggie patty with house-made salsa, fresh avocado slices and lettuce..",
+        "button": "Add To Cart",
+        "button2": "ADD EXTRA"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/burger1.webp",
+        "title": "CALIFORNIA CHICKEN",
+        "price": "$3.50",
+        "content": "House-made guac, hardwood-smoked bacon, Provolone, pickles, lettuce, tomatoes and mayo.",
+        "button": "Add To Cart",
+        "button2": "ADD EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/burger2.webp",
+        "title": "BLACK AND BLEU",
+        "price": "$3.00",
+        "content": "Sautéed and blackened portobello mushrooms, caramelized onions, creamy cheese sauce.",
+        "button": "Add To Cart",
+        "button2": "ADD EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/burger3.webp",
+        "title": "CHICKEN BURGER",
+        "price": "$2.50",
+        "content": "House-made guac, hardwood-smoked bacon, Provolone, pickles, lettuce, tomatoes and mayo.",
+        "button": "Add To Cart",
+        "button2": "ADD EXTRA"
+      },
+      {
+        "img": "/Images/Burgers/burger4.webp",
+        "title": "VEGAN BURGER",
+        "price": "$3.50",
+        "content": "Ancient-grain-and-quinoa veggie patty with house-made salsa, fresh avocado slices and lettuce..",
+        "button": "Add To Cart",
+        "button2": "ADD EXTRA"
+      }
+    ]
+  }
+]

@@ -1,0 +1,364 @@
+.container {
+  background: url("../../../assets/Find/Background.png");
+  width: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 10% 5% 5%;
+  color: #fff;
+  flex-wrap: wrap !important;
+  position: relative;
+  .row {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  .left-find {
+    width: 55%;
+    position: relative;
+    z-index: 1;
+  }
+  .find {
+    width: 100%;
+    height: 280px;
+    position: relative;
+    background-image: url("../../../assets/Find/Group\ 12742.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  .text-find {
+    position: absolute;
+    top: 32%;
+    left: 45%;
+    transform: translate(-50%, -35%);
+    z-index: 2;
+    h1 {
+      font-size: max(15px, 1.7vw);
+      font-weight: 500;
+      margin-bottom: 5px;
+      color: #2a2a2a;
+    }
+    p {
+      font-size: max(11px, 0.8vw);
+      font-weight: 300;
+      color: #2a2a2a;
+    }
+  }
+  .boxes {
+    display: flex;
+    align-items: center;
+    width: 50%;
+    color: #000;
+    border-radius: 10px;
+    background-color: #fff;
+    gap: max(10px, 1.5vw);
+    margin-top: max(30px, 3.5vw);
+    margin-left: 7.5%;
+    @media (max-width: 1400px) {
+      width: 55%;
+    }
+  }
+  .icon {
+    background-color: #f15a29;
+    width: max(50px, 2.5vw);
+    height: max(50px, 2.5vw);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    .munchief {
+      content: url("../../../assets/Find/Group\ 12526.png");
+      width: max(25px, 1.7vw);
+      height: max(25px, 1.7vw);
+    }
+  }
+  .apple-top,
+  .samsung-top {
+    display: flex;
+    align-items: center;
+    gap: max(5px, 0.6vw);
+    svg {
+      font-size: max(13px, 1.1vw);
+    }
+    small {
+      font-size: max(10px, 0.7vw);
+      font-weight: 300;
+    }
+    p {
+      font-size: max(13px, 1vw);
+      font-weight: 500;
+    }
+  }
+
+  .right-side {
+    width: 45%;
+    position: relative;
+    .image1 {
+      content: url("../../../assets/Find/Group\ 12738.png");
+      margin: 0 auto;
+      @media (max-width: 1400px) {
+        width: 320px;
+      }
+    }
+    .image2 {
+      content: url("../../../assets/Find/flame-danger-svgrepo-com.png");
+      position: absolute;
+      margin-left: 8%;
+      top: 20%;
+      width: max(35px, 4vw);
+    }
+    .box {
+      align-items: center;
+      background: #fff;
+      border-radius: max(7.5px, 0.6vw);
+      display: flex;
+      max-width: 50%;
+      position: absolute;
+      padding: 2.5px 7.5px;
+      right: 13%;
+      bottom: 0;
+      width: fit-content;
+      z-index: 4;
+      cursor: pointer;
+      transition: .3s ease-in-out;
+      &:hover{
+        background: var(--main-color);
+        transition: .3s ease-in-out;
+        span{
+          color: #fff;
+        }
+        .price small{
+          color: #fff;
+        }
+      }
+      @media (max-width:1200px) {
+        right: 5%;
+      }
+      .img1 {
+        content: url("../../../assets/Find/pexels-beqa-tefnadze-803290.png");
+        width: max(45px, 3.5vw);
+        height: max(40px, 3vw);
+        margin-right: 10px;
+      }
+
+      span {
+        font-size: max(10px, 0.7vw);
+        color: #000;
+        font-weight: 500;
+      }
+
+      .flex-icons {
+        display: flex;
+        align-items: center;
+        margin: max(3px, 0.2vw) 0;
+      }
+
+      .flex-icons svg {
+        font-size: max(8px, 0.8vw);
+        color: #F4CC06;
+      }
+
+      .price {
+        display: flex;
+        align-items: center;
+        gap: 2px;
+      }
+
+      .price small {
+        color: #000;
+      }
+
+      .price svg {
+        color: #F4CC06;
+        font-size: max(8px, 0.7vw);
+      }
+    }
+    .clock {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      top: 15%;
+      right: 20%;
+      border-radius: 15px;
+      width: max(45px, 3vw);
+      height: max(45px, 3vw);
+      background-color: var(--second-color);
+      rotate: -20deg;
+      transition: .5s ease-in-out;
+      cursor: pointer;
+      &:hover{
+        rotate: 0deg;
+      transition: .5s ease-in-out;
+      }
+      svg {
+        font-size: max(20px, 1.5vw);
+      }
+    }
+    .truck {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      bottom: 0;
+      left: 15%;
+      border-radius: 15px;
+      width: max(45px, 3vw);
+      height: max(45px, 3vw);
+      background-color: var(--second-color);
+      rotate: 20deg;
+      transition: .5s ease-in-out;
+      cursor: pointer;
+      &:hover{
+        rotate: 0deg;
+      transition: .5s ease-in-out;
+      }
+      svg {
+        font-size: max(20px, 1.4vw);
+      }
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  .container .left-find .boxes {
+    width: 65%;
+  }
+}
+
+
+@media (max-width:1000px) {
+  .container {
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      margin: auto;
+      gap: max(30px,3vw);
+    }
+    .text-find{
+      top: 36%;
+    }
+    .left-find {
+      order: 2; 
+      width: 60%;
+    }
+    .right-side {
+      order: 1;
+      width: 60%;
+      .image1{
+        width: max(150px,30vw);
+      }
+    }
+  }
+}
+
+@media (max-width:800px) {
+  .container {
+    .left-find {
+      width: 70%;
+    }
+    .right-side {
+      width: 70%;
+      padding: 5% 0;
+      .image1{
+        width: max(150px,30vw);
+      }
+    }
+  }
+}
+@media (max-width:800px) {
+  .container {
+    .left-find {
+      width: 70%;
+      .boxes{
+        margin-top: 0;
+      }
+    }
+    .right-side {
+      width: 70%;
+      padding: 5% 0;
+      .image1{
+        width: max(150px,30vw);
+      }
+    }
+  }
+}
+@media (max-width:650px) {
+  .container {
+    padding: 10% 2.5% 5%;
+    .left-find {
+      width: 80%;
+    }
+    .right-side {
+      width: 70%;
+      .image1{
+        margin-bottom: 5%;
+      }
+    }
+  }
+}
+@media (max-width:550px) {
+  .container {
+    padding: 10% 2.5% 5%;
+    .left-find {
+      width: 100%;
+      .boxes{
+        width: 75%;
+      }
+    }
+    .right-side {
+      width: 80%;
+      .image1{
+        width: 50%;
+        margin-bottom: 5%;
+      }
+    }
+  }
+}
+@media (max-width:450px) {
+  .container {
+    padding: 10% 2.5% 5%;
+    .left-find {
+      width: 100%;
+      .boxes{
+        width: 75%;
+      }
+    }
+    .right-side {
+      width: 80%;
+      .image1{
+        width: 50%;
+        margin-bottom: 10%;
+      }
+    }
+    .find{
+      height: 250px;
+    }
+  }
+}
+@media (max-width:400px) {
+  .container {
+    padding: 10% 0 5%;
+    .left-find {
+      width: 100%;
+      .boxes{
+        width: 90%;
+        margin-left: 5%;
+      }
+    }
+    .right-side {
+      width: 95%;
+    }
+    .text-find{
+      top: 37%;
+    }
+    .find{
+      width: 100%;
+    }
+  }
+}

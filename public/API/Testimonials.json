@@ -1,0 +1,166 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Testimonials/icon2.webp",
+        "name": "Jonathan Majors",
+        "place": "Belle Vue",
+        "comment":"Belle Vue served me the best salmon, i've ever had in my life",
+        "img": "/Images/Menu/image6.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Replies",
+        "button":"See More"
+      },
+      {
+        "icon": "/Images/Testimonials/icon1.webp",
+        "name": "Andy Rashad",
+        "place": "Hazelwoods",
+        "comment":"I ordered a cheesecake at Hazelwoods and oh my, cant wait to go back there",
+        "img": "/Images/Menu/image7.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Replies",
+        "button":"See More"
+      },
+      {
+        "icon": "/Images/Testimonials/icon4.webp",
+        "name": "Emma Stones",
+        "place": "Daria Anne",
+        "comment":"I tried the special Quatro Pizza they serve and it was exquisite didn't think...",
+        "img": "/Images/Menu/image5.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Replies",
+        "button":"See More"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Testimonials/icon2.webp",
+        "name": "Jonathan Majors",
+        "place": "Belle Vue",
+        "comment":"Belle Vue served me the best salmon, i've ever had in my life",
+        "img": "/Images/Menu/image6.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Replies",
+        "button":"See More"
+      },
+      {
+        "icon": "/Images/Testimonials/icon1.webp",
+        "name": "Andy Rashad",
+        "place": "Hazelwoods",
+        "comment":"I ordered a cheesecake at Hazelwoods and oh my, cant wait to go back there",
+        "img": "/Images/Menu/image7.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Replies",
+        "button":"See More"
+      },
+      {
+        "icon": "/Images/Testimonials/icon4.webp",
+        "name": "Emma Stones",
+        "place": "Daria Anne",
+        "comment":"I tried the special Quatro Pizza they serve and it was exquisite didn't think...",
+        "img": "/Images/Menu/image5.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Replies",
+        "button":"See More"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Testimonials/icon2.webp",
+        "name": "Jonathan Majors",
+        "place": "Belle Vue",
+        "comment":"Belle Vue served me the best salmon, i've ever had in my life",
+        "img": "/Images/Menu/image6.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Replies",
+        "button":"See More"
+      },
+      {
+        "icon": "/Images/Testimonials/icon1.webp",
+        "name": "Andy Rashad",
+        "place": "Hazelwoods",
+        "comment":"I ordered a cheesecake at Hazelwoods and oh my, cant wait to go back there",
+        "img": "/Images/Menu/image7.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Replies",
+        "button":"See More"
+      },
+      {
+        "icon": "/Images/Testimonials/icon4.webp",
+        "name": "Emma Stones",
+        "place": "Daria Anne",
+        "comment":"I tried the special Quatro Pizza they serve and it was exquisite didn't think...",
+        "img": "/Images/Menu/image5.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Replies",
+        "button":"See More"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "icon": "/Images/Testimonials/icon2.webp",
+        "name": "Jonathan Majors",
+        "place": "Belle Vue",
+        "comment":"Belle Vue served me the best salmon, i've ever had in my life",
+        "img": "/Images/Menu/image6.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Replies",
+        "button":"See More"
+      },
+      {
+        "icon": "/Images/Testimonials/icon1.webp",
+        "name": "Andy Rashad",
+        "place": "Hazelwoods",
+        "comment":"I ordered a cheesecake at Hazelwoods and oh my, cant wait to go back there",
+        "img": "/Images/Menu/image7.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Replies",
+        "button":"See More"
+      },
+      {
+        "icon": "/Images/Testimonials/icon4.webp",
+        "name": "Emma Stones",
+        "place": "Daria Anne",
+        "comment":"I tried the special Quatro Pizza they serve and it was exquisite didn't think...",
+        "img": "/Images/Menu/image5.webp",
+        "face":"/Images/Testimonials/icon4.webp",
+        "face1":"/Images/Testimonials/icon3.webp",
+        "more":"+4",
+        "replies":"6+ Replies",
+        "button":"See More"
+      }
+    ]
+  }
+]

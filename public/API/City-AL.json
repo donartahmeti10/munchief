@@ -1,0 +1,43 @@
+[
+    {
+      "cls": "tab1",
+      "items": [
+        {
+          "img": "/Images/City/city1.webp",
+          "title": "Restorante",
+          "place": "Los Angeles",
+          "button": "Mëso Më Shumë"
+        },
+        {
+          "img": "/Images/City/city2.webp",
+          "title": "Restorante",
+          "place": "Tokio",
+          "button": "Mëso Më Shumë"
+        },
+        {
+          "img": "/Images/City/city3.webp",
+          "title": "Restorante",
+          "place": "Paris",
+          "button": "Mëso Më Shumë"
+        },
+        {
+          "img": "/Images/City/city4.webp",
+          "title": "Restorante",
+          "place": "Milano",
+          "button": "Mëso Më Shumë"
+        },
+        {
+          "img": "/Images/City/city5.webp",
+          "title": "Restorante",
+          "place": "Tirana",
+          "button": "Mëso Më Shumë"
+        },
+        {
+          "img": "/Images/City/city6.webp",
+          "title": "Restorante",
+          "place": "Atena",
+          "button": "Mëso Më Shumë"
+        }
+      ]
+    }
+  ]

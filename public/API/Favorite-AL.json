@@ -1,0 +1,150 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Favorite/image1.webp",
+        "user": "TOP",
+        "title": "Rachel Claire",
+        "price": "Ferizaj",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Favorite/image2.webp",
+        "user": "TOP",
+        "title": "Jonathan Borba",
+        "price": "Ferizaj",
+        "served": "2226 Rruga Lokust",
+        "choice": "Bar",
+        "choice1": "Tradicionale",
+        "choice2": "Frëngjisht",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Favorite/image3.webp",
+        "user": "TOP",
+        "title": "Daria Anne",
+        "price": "Ferizaj",
+        "served": "3824 Rruga Bërç",
+        "choice": "Bar",
+        "choice1": "Italian",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Favorite/image4.webp",
+        "user": "TOP",
+        "title": "Belle Vue",
+        "price": "Ferizaj",
+        "served": "4081 Rruga e Hollow Oak Black",
+        "choice": "Pasta",
+        "choice1": "Tradicionale",
+        "choice2": "Stek",
+        "button": "Kontrollo Menun"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Favorite/image1.webp",
+        "user": "TOP",
+        "title": "Rachel Claire",
+        "price": "Ferizaj",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Favorite/image2.webp",
+        "user": "TOP",
+        "title": "Jonathan Borba",
+        "price": "Ferizaj",
+        "served": "2226 Rruga Lokust",
+        "choice": "Bar",
+        "choice1": "Tradicionale",
+        "choice2": "Frëngjisht",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Favorite/image3.webp",
+        "user": "TOP",
+        "title": "Daria Anne",
+        "price": "Ferizaj",
+        "served": "3824 Rruga Bërç",
+        "choice": "Bar",
+        "choice1": "Italian",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Favorite/image4.webp",
+        "user": "TOP",
+        "title": "Belle Vue",
+        "price": "Ferizaj",
+        "served": "4081 Rruga e Hollow Oak Black",
+        "choice": "Pasta",
+        "choice1": "Tradicionale",
+        "choice2": "Mish",
+        "button": "Kontrollo Menun"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Favorite/image1.webp",
+        "user": "TOP",
+        "title": "Rachel Claire",
+        "price": "Ferizaj",
+        "served": "4453 Avenua Williams",
+        "choice": "Bar",
+        "choice1": "Frëngjisht",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Favorite/image2.webp",
+        "user": "TOP",
+        "title": "Jonathan Borba",
+        "price": "Ferizaj",
+        "served": "2226 Rruga Lokust",
+        "choice": "Bar",
+        "choice1": "Tradicionale",
+        "choice2": "Frëngjisht",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Favorite/image3.webp",
+        "user": "TOP",
+        "title": "Daria Anne",
+        "price": "Ferizaj",
+        "served": "3824 Rruga Bërç",
+        "choice": "Bar",
+        "choice1": "Italian",
+        "choice2": "Pasta",
+        "button": "Kontrollo Menun"
+      },
+      {
+        "img": "/Images/Favorite/image4.webp",
+        "user": "TOP",
+        "title": "Belle Vue",
+        "price": "Ferizaj",
+        "served": "4081 Rruga e Hollow Oak Black",
+        "choice": "Pasta",
+        "choice1": "Tradicionale",
+        "choice2": "Mish",
+        "button": "Kontrollo Menun"
+      }
+    ]
+  }
+      
+]

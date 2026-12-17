@@ -1,0 +1,478 @@
+.address-container {
+  position: relative;
+  overflow: hidden;
+  .address {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .left-address {
+      width: 70%;
+      background: url("../../../assets/Address/pexels-norma-mortenson-4393436.png");
+      padding: 10% 5% 7.5%;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      .shadow {
+        background: linear-gradient(
+          89deg,
+          rgba(15, 13, 15, 0.7),
+          hsla(0, 0%, 0%, 0.58)
+        );
+        width: 70%;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+      .does {
+        display: flex;
+        flex-direction: column;
+        h1 {
+          font-size: max(25px, 2.5vw);
+          color: #fff;
+          z-index: 2;
+          width: 70%;
+          margin: max(25px, 2vw) 0;
+          font-weight: 400;
+        }
+        .line-first {
+          display: flex;
+          flex-direction: column;
+          gap: 2rem;
+        }
+        .top {
+          display: flex;
+          align-items: center;
+          flex-wrap: wrap;
+          gap: 2vw;
+          z-index: 3;
+        }
+        .correct {
+          display: flex;
+          flex-direction: column;
+          gap: 5px;
+          width: 40%;
+          h3 {
+            font-size: max(13px, 1vw);
+            color: #fff;
+            font-weight: 400;
+          }
+        }
+        .second-line {
+          display: flex;
+          flex-direction: column;
+          padding-top: max(40px, 5vw);
+          gap: 2vw;
+        }
+        .line-boxes {
+          display: flex;
+          align-items: center;
+          gap: 2vw;
+          z-index: 3;
+        }
+        .correct1 {
+          display: flex;
+          flex-direction: column;
+          width: 25.5%;
+          gap: 5px;
+          @media (max-width:1100px) {
+            width: 28%;
+          }
+          h3 {
+            font-size: max(13px, 1vw);
+            color: #fff;
+            font-weight: 400;
+          }
+        }
+        .email-container {
+          display: flex;
+          align-items: center;
+          margin: 0;
+          background-color: transparent;
+          border: 1.5px solid #ccc;
+          width: 100%;
+          border-radius: 10px;
+          input:-webkit-autofill,
+          input:-webkit-autofill:hover,
+          input:-webkit-autofill:focus,
+          input:-webkit-autofill:active {
+              transition: background-color 5000s ease-in-out 0s;
+              -webkit-text-fill-color: #fff !important;
+          }
+          span {
+            font-size: max(12.5px, 1vw);
+            margin: 0 max(5px, 0.35vw) 0 max(15px, 1px);
+            color: #ddd;
+          }
+          small {
+            font-size: max(12.5px, 1vw);
+            margin-right: max(15px, 1px);
+            color: #ddd;
+          }
+          input {
+            border: 0;
+            background: none;
+            flex: 1;
+            height: max(30px, 2.5vw);
+            font-size: max(10px, 0.8vw);
+            margin-left: max(5px, 0.5vw);
+            color: #fff;
+            &::placeholder {
+              color: #c4c4c4;
+            }
+            &:focus {
+              outline: none;
+            }
+          }
+        }
+        .buttons {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          cursor: pointer;
+          width: 83%;
+          border: 1px solid #fff;
+          border-radius: max(20px, 2vw);
+          margin-top: max(20px, 3vw);
+          z-index: 3;
+          p {
+            width: 33%;
+            padding: max(10px, 1vw);
+            font-size: max(13px, 1vw);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border-radius: max(20px, 2vw);
+            color: #fff;
+            &:hover {
+              background-color: var(--main-color);
+            }
+          }
+        }
+        .btn {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+          width: 83%;
+          margin-top: max(20px, 2vw);
+          padding: max(10px, 0.8vw) max(25px, 2vw) max(10px, 0.8vw);
+        }
+      }
+    }
+    .right-address {
+      width: 30%;
+      h2 {
+        font-size: max(20px, 2vw);
+        font-weight: 400;
+        margin: max(40px, 6vw) 0 max(7px, 0.7vw) 0;
+        padding-left: max(15px, 5vw);
+      }
+      h4 {
+        font-size: max(15px, 1.5vw);
+        font-weight: 400;
+        color: var(--main-color);
+        padding-left: max(15px, 5vw);
+      }
+      .price {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        border-bottom: 1px solid #e6e6e6;
+        padding-left: max(15px, 4.1vw);
+        .top-shop {
+          display: flex;
+          justify-content: space-between;
+          padding: max(10px, 1vw) max(15px, 5vw) 0 max(10px, 1vw);
+          .left-textt{
+            display: flex;
+
+          }
+          small {
+            font-size: max(13px, 1.2vw);
+            color: var(--main-color);
+            margin-right: max(6px, 0.6vw);
+            font-weight: 300;
+          }
+          p {
+            font-size: max(10px, 1vw);
+            font-weight: 400;
+          }
+          span {
+            font-size: max(10px, 0.8vw);
+            color: #4d4d4d;
+            margin-top: 4px;
+            &:hover svg {
+              color: var(--main-color);
+            }
+            svg {
+              color: #a8a8a8;
+              margin-left: max(7px, 0.8vw);
+            }
+          }
+        }
+        h5 {
+          padding: 0 max(10px, 1vw) max(10px, 1vw) max(15px, 2.5vw);
+          font-size: max(10px, 0.8vw);
+          font-weight: 400;
+        }
+      }
+      .subtotal {
+        padding: max(20px, 2vw) max(15px, 5vw) max(20px, 2vw)  max(15px, 5vw);;
+        .price1 {
+          padding: max(10px, 1vw);
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          span {
+            font-size: max(13px, 1vw);
+          }
+          small {
+            font-size: max(13px, 0.8vw);
+          }
+          .green {
+            color: #00a20b;
+          }
+        }
+      }
+      .delivery {
+        display: flex;
+        align-items: center;
+        padding: max(10px, 1vw) 0 max(10px,1vw)  max(15px, 5vw);;
+        border-top: 1px solid #e6e6e6;
+        border-bottom: 1px solid #e6e6e6;
+        @media (max-width:450px) {
+          display: flex;
+          flex-direction: column;
+          text-align: center;
+          gap: 1rem;
+          }
+        .left-delivery {
+          width: max(50px, 3vw);
+          height: max(50px, 2.5vw);
+          background-color: #340d00;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-right: max(10px,1vw);
+          @media (max-width:1000px) {
+            width: max(55px, 3vw);
+          height: max(50px, 2.5vw);
+          }
+          .img {
+            content: url("../../../assets/About/Fast\ Charging.png");
+            width: max(30px, 1.6vw);
+            -webkit-animation: flicker-1 1.5s linear infinite both;
+            animation: flicker-1 1.5s linear infinite both;
+          }
+        }
+        .right-delivery {
+          font-size: max(13px, 1vw);
+          font-weight: 400;
+          .cl {
+            color: var(--main-color);
+            cursor: pointer;
+          }
+        }
+      }
+      .image-container{
+        padding: max(15px,1vw) max(15px,1vw) max(25px,9vw) max(15px,1vw);
+        display: flex;
+        justify-content: center;
+        .img{
+            content: url('../../../assets/Address/img1.png');
+            width: max(50px,9vw);
+        }
+      }
+      .total{
+        padding: max(15px,1vw);
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        background-color: #EEEEEE;
+        .total-price{
+            display: flex;
+            align-items: center;
+            gap: max(30px,10vw);
+            padding: max(15px,1vw) max(20px,4.5vw);
+            p{
+                font-size: max(13px,1.5vw);
+            }
+            small{
+                font-size: max(15px,1.5vw);
+                font-weight: 400;
+            }
+        }
+      }
+    }
+  }
+}
+
+
+
+
+@media (max-width:1000px) {
+  .address-container{
+    .address{
+      display: flex;
+      flex-direction: column;
+      .left-address{
+        width: 100%;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        .shadow{
+          width: 100%;
+          top: 0;
+        }
+        .does{
+          display: flex;
+          justify-content: center;
+          text-align: center;
+          h1{
+            width: 100%;
+          }
+          .top{
+            display: flex;
+            justify-content: center;
+          }
+          .correct{
+            width: 40%;
+            @media (max-width:750px) {
+              width: 80%;
+            }
+            @media (max-width:500px) {
+              width: 90%;
+            }
+          }
+          .correct1{
+            width: 25.5%;
+            @media (max-width:750px) {
+              width: 40%;
+            }
+            @media (max-width:500px) {
+              width: 90%;
+            }
+          }
+          .line-boxes{
+            display: flex;
+            justify-content: center;
+            @media (max-width:750px) {
+              display: flex;
+              flex-wrap: wrap;
+              justify-content: center;
+              gap: 1.5rem;
+            }
+          }
+          .buttons, .btn{
+            display: flex;
+            justify-content: center;
+            margin: max(20px,3vw) auto 0;
+            @media (max-width:500px) {
+              width: 90%;
+            }
+          }
+        }
+      }
+      .right-address{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding-top: max(25px,3vw);
+        .price{
+          .top-shop{
+            display: flex;
+            justify-content: space-between;
+            padding-right: 5%;
+          }
+        }
+        .image-container{
+          padding: max(40px,5vw) 0  max(120px,15vw) 0;
+          .img{
+            width: 30%;
+            @media (max-width:400px) {
+              width: 45%;
+            }
+          }
+        }
+        .total{
+          width: 100%;
+          .total-price{
+            display: flex;
+            justify-content: space-between;
+            padding-right:30vw;
+            @media (max-width:500px) {
+              padding-right: 10vw;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+
+
+@-webkit-keyframes flicker-1 {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  41.99% {
+    opacity: 1;
+  }
+  42% {
+    opacity: 0;
+  }
+  43% {
+    opacity: 0;
+  }
+  43.01% {
+    opacity: 1;
+  }
+  47.99% {
+    opacity: 1;
+  }
+  48% {
+    opacity: 0;
+  }
+  49% {
+    opacity: 0;
+  }
+  49.01% {
+    opacity: 1;
+  }
+}
+@keyframes flicker-1 {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  41.99% {
+    opacity: 1;
+  }
+  42% {
+    opacity: 0;
+  }
+  43% {
+    opacity: 0;
+  }
+  43.01% {
+    opacity: 1;
+  }
+  47.99% {
+    opacity: 1;
+  }
+  48% {
+    opacity: 0;
+  }
+  49% {
+    opacity: 0;
+  }
+  49.01% {
+    opacity: 1;
+  }
+}

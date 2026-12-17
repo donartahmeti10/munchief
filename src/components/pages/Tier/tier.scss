@@ -1,0 +1,327 @@
+.tier-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 7.5%;
+  margin-bottom: 10%;
+  .left-tier {
+    width: 50%;
+    .tier-img1 {
+      content: url("../../../assets/Tier/Path\ 10824.png");
+      width: max(200px, 40vw);
+    }
+    .tier-img2 {
+      content: url("../../../assets/Tier/halftone-sunburst-1-by-PhotoshopSupply.png");
+      position: absolute;
+      width: max(200px, 40vw);
+      top: 0;
+      @media (max-width:1170px) {
+        top: 2.5%;
+      }
+      @media (max-width:1100px) {
+        top: 5%;
+      }
+    }
+    .tier-img3 {
+      content: url("../../../assets/Tier/Layer\ 12.png");
+      position: absolute;
+      width: max(100px, 35vw);
+      top: -7.5%;
+      margin-left: 5%;
+    }
+    .tier-img4 {
+      content: url("../../../assets/Tier/Layer\ 22.png");
+      position: absolute;
+      width: max(100px, 15vw);
+      top: 30%;
+      margin-left: 15%;
+      -webkit-animation: flicker-1 2s linear infinite both;
+	        animation: flicker-1 2s linear infinite both;
+    }
+  }
+  .right-tier {
+    width: 50%;
+    margin-left: 5%;
+    h2 {
+      font-size: max(20px, 2.5vw);
+      font-weight: 300;
+      color: #232323;
+      margin-bottom: max(15px, 1vw);
+      width: 70%;
+    }
+    span {
+      font-size: max(13px, 1vw);
+      width: 50%;
+      display: flex;
+      font-weight: 300;
+      color: #4d4d4d;
+      margin-top: 20px;
+    }
+    .items {
+      display: flex;
+      align-items: flex-start;
+      flex-direction: column;
+      gap: max(20px, 1.5vw);
+      flex: 1;
+      margin-top: max(15px, 1vw);
+    }
+    .item {
+      display: flex;
+      align-items: center;
+      gap: max(10px, 0.7vw);
+      flex: 1;
+      p {
+        font-size: max(13px, 0.8vw);
+        color: #232323;
+      }
+      .icon1 {
+        content: url("../../../assets/Tier/cinnamon-spice-svgrepo-com.png");
+        width: max(15px, 1.5vw);
+      }
+      .icon2 {
+        content: url("../../../assets/Tier/Group\ 12827.png");
+        width: max(15px, 1.5vw);
+      }
+      .icon3 {
+        content: url("../../../assets/Tier/Group\ 12840.png");
+        width: max(15px, 1.5vw);
+      }
+    }
+    .buttons {
+      display: flex;
+      align-items: center;
+      gap: max(6px, 0.7vw);
+      margin-top: max(15px, 2vw);
+      .btn1{
+        background:#fff;
+        color: #4D4D4D;
+        border: 1px solid #4D4D4D;
+        font-size: max(12px, 0.85vw);
+        border-radius: max(20px, 1.5vw);
+        font-weight: 400;
+        padding: max(7px, 0.6vw) max(25px, 2vw) max(7px, 0.6vw);
+        overflow: hidden;
+        -webkit-animation: shake-bottom 0.8s cubic-bezier(0.770, 0.000, 0.175, 1.000) infinite both;
+        animation: shake-bottom 0.9s cubic-bezier(0.770, 0.000, 0.175, 1.000) infinite both;
+        &:hover{
+          -webkit-animation: shake-bottom 0.8s cubic-bezier(0.770, 0.000, 0.175, 1.000) both;
+        animation: shake-bottom 0.9s cubic-bezier(0.770, 0.000, 0.175, 1.000) both;
+        }
+      }
+    }
+  }
+}
+
+
+@media (max-width:1000px) {
+  .tier-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: max(20px,3vw);
+    .left-tier{
+      width: 100%;
+      .tier-img1{
+        width: 70%;
+      }
+      .tier-img2{
+        width: 70%;
+        top: 0;
+      }
+      .tier-img3{
+        width: 60%;
+        top: -4%;
+      }
+      .tier-img4{
+        width: 25%;
+        top: max(30px,15vw);
+        margin-left: 20%;
+      }
+    }
+    .right-tier{
+      width: 100%;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      margin: 0;
+      .items{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+      .item{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        flex-direction: column;
+      }
+      h2{
+        width: 100%;
+        margin-top: 5%;
+      }
+      span{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+      }
+    }
+  }
+}
+
+@media (max-width:500px) {
+  .tier-container{
+    .left-tier{
+      .tier-img1{
+        width: 80%;
+      }
+      .tier-img2{
+        width: 80%;
+      }
+      .tier-img3{
+        width: 70%;
+      }
+      .tier-img4{
+        top: 8%;
+        width: 35%;
+        @media (max-width:350px) {
+          top: 6%;
+        }
+      }
+    }
+  }
+}
+
+
+ @-webkit-keyframes flicker-1 {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  41.99% {
+    opacity: 1;
+  }
+  42% {
+    opacity: 0;
+  }
+  43% {
+    opacity: 0;
+  }
+  43.01% {
+    opacity: 1;
+  }
+  47.99% {
+    opacity: 1;
+  }
+  48% {
+    opacity: 0;
+  }
+  49% {
+    opacity: 0;
+  }
+  49.01% {
+    opacity: 1;
+  }
+}
+@keyframes flicker-1 {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  41.99% {
+    opacity: 1;
+  }
+  42% {
+    opacity: 0;
+  }
+  43% {
+    opacity: 0;
+  }
+  43.01% {
+    opacity: 1;
+  }
+  47.99% {
+    opacity: 1;
+  }
+  48% {
+    opacity: 0;
+  }
+  49% {
+    opacity: 0;
+  }
+  49.01% {
+    opacity: 1;
+  }
+}
+
+@-webkit-keyframes shake-bottom {
+  0%,
+  100% {
+    -webkit-transform: rotate(0deg);
+            transform: rotate(0deg);
+    -webkit-transform-origin: 50% 100%;
+            transform-origin: 50% 100%;
+  }
+  10% {
+    -webkit-transform: rotate(2deg);
+            transform: rotate(2deg);
+  }
+  20%,
+  40%,
+  60% {
+    -webkit-transform: rotate(-4deg);
+            transform: rotate(-4deg);
+  }
+  30%,
+  50%,
+  70% {
+    -webkit-transform: rotate(4deg);
+            transform: rotate(4deg);
+  }
+  80% {
+    -webkit-transform: rotate(-2deg);
+            transform: rotate(-2deg);
+  }
+  90% {
+    -webkit-transform: rotate(2deg);
+            transform: rotate(2deg);
+  }
+}
+@keyframes shake-bottom {
+  0%,
+  100% {
+    -webkit-transform: rotate(0deg);
+            transform: rotate(0deg);
+    -webkit-transform-origin: 50% 100%;
+            transform-origin: 50% 100%;
+  }
+  10% {
+    -webkit-transform: rotate(2deg);
+            transform: rotate(2deg);
+  }
+  20%,
+  40%,
+  60% {
+    -webkit-transform: rotate(-4deg);
+            transform: rotate(-4deg);
+  }
+  30%,
+  50%,
+  70% {
+    -webkit-transform: rotate(4deg);
+            transform: rotate(4deg);
+  }
+  80% {
+    -webkit-transform: rotate(-2deg);
+            transform: rotate(-2deg);
+  }
+  90% {
+    -webkit-transform: rotate(2deg);
+            transform: rotate(2deg);
+  }
+}

@@ -1,0 +1,189 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Filter/img1.webp",
+        "stars": "/Images/Filter/stars1.webp",
+        "title": "Metroch",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Filter/img2.webp",
+        "stars": "/Images/Filter/stars1.webp",
+        "shadow":"Shadow",
+        "closed": "JETZT GESCHLOSSEN",
+        "title": "Wright",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Filter/img3.webp",
+        "stars": "/Images/Filter/stars1.webp",
+        "title": "Wallachia",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Filter/img4.webp",
+        "stars": "/Images/Filter/stars1.webp",
+        "title": "Flippovskaya",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Filter/img5.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "title": "Elli Boujee",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Filter/img6.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "title": "Hazelwoods",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Filter/img7.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "title": "Marie T",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Filter/img8.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "shadow":"Shadow",
+        "closed": "JETZT GESCHLOSSEN",
+        "title": "ReedPasta",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Filter/img9.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "title": "GSteak",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Filter/img10.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "title": "Norris",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Filter/img11.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "shadow":"Shadow",
+        "closed": "JETZT GESCHLOSSEN",
+        "title": "Ford Food",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Filter/img12.webp",
+        "stars": "/Images/Filter/stars2.webp",
+        "title": "Bulger Burger",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Filter/img13.webp",
+        "stars": "/Images/Filter/stars3.webp",
+        "title": "Die Smiths",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Filter/img14.webp",
+        "stars": "/Images/Filter/stars3.webp",
+        "title": "Pixies",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Filter/img15.webp",
+        "stars": "/Images/Filter/stars3.webp",
+        "title": "Medusa",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      },
+      {
+        "img": "/Images/Filter/img16.webp",
+        "stars": "/Images/Filter/stars3.webp",
+        "title": "Rachel Claire",
+        "price": "Kalifornien",
+        "served": "4453 Williams Avenue",
+        "choice": "Bar",
+        "choice1": "Französisch",
+        "choice2": "Pasta",
+        "button": "Menü überprüfen"
+      }
+    ]
+  }
+]

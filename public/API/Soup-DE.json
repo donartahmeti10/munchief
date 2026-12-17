@@ -1,0 +1,113 @@
+[
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/salad1.webp",
+        "title": "AVO-COBB-O",
+        "price": "$4.00",
+        "content": "Gegrilltes Hähnchenbrustfilet, geräucherter Bauchspeck, Bleu-Käsekrümel, hart gekochte Eier, Tomaten.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/salad2.webp",
+        "title": "HAUSSALAT",
+        "price": "$3.50",
+        "content": "Hähnchen, Paprika, Kidneybohnen und authentische Gewürze. Mit Cheddar und Sauerrahm garniert.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/salad3.webp",
+        "title": "KNUSPRIGES HÜHNCHEN",
+        "price": "$3.50",
+        "content": "Hähnchenstreifen, hart gekochte Eier, geräucherter Bauchspeckkrümel, Tomaten und Croutons.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/salad4.webp",
+        "title": "HÜHNCHENTORTILLA",
+        "price": "$3.00",
+        "content": "Hähnchen, Paprika, Kidneybohnen und authentische Gewürze. Mit Cheddar und Sauerrahm garniert.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/salad1.webp",
+        "title": "AVO-COBB-O",
+        "price": "$4.00",
+        "content": "Gegrilltes Hähnchenbrustfilet, geräucherter Bauchspeck, Bleu-Käsekrümel, hart gekochte Eier, Tomaten.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/salad2.webp",
+        "title": "HAUSSALAT",
+        "price": "$3.50",
+        "content": "Hähnchen, Paprika, Kidneybohnen und authentische Gewürze. Mit Cheddar und Sauerrahm garniert.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/salad3.webp",
+        "title": "KNUSPRIGES HÜHNCHEN",
+        "price": "$3.50",
+        "content": "Hähnchenstreifen, hart gekochte Eier, geräucherter Bauchspeckkrümel, Tomaten und Croutons.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/salad4.webp",
+        "title": "HÜHNCHENTORTILLA",
+        "price": "$3.00",
+        "content": "Hähnchen, Paprika, Kidneybohnen und authentische Gewürze. Mit Cheddar und Sauerrahm garniert.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      }
+    ]
+  },
+  {
+    "cls": "tab1",
+    "items": [
+      {
+        "img": "/Images/Burgers/salad1.webp",
+        "title": "AVO-COBB-O",
+        "price": "$4.00",
+        "content": "Gegrilltes Hähnchenbrustfilet, geräucherter Bauchspeck, Bleu-Käsekrümel, hart gekochte Eier, Tomaten.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/salad2.webp",
+        "title": "HAUSSALAT",
+        "price": "$3.50",
+        "content": "Hähnchen, Paprika, Kidneybohnen und authentische Gewürze. Mit Cheddar und Sauerrahm garniert.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/salad3.webp",
+        "title": "KNUSPRIGES HÜHNCHEN",
+        "price": "$3.50",
+        "content": "Hähnchenstreifen, hart gekochte Eier, geräucherter Bauchspeckkrümel, Tomaten und Croutons.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      },
+      {
+        "img": "/Images/Burgers/salad4.webp",
+        "title": "HÜHNCHENTORTILLA",
+        "price": "$3.00",
+        "content": "Hähnchen, Paprika, Kidneybohnen und authentische Gewürze. Mit Cheddar und Sauerrahm garniert.",
+        "button": "In den Warenkorb",
+        "button2": "EXTRA HINZUFÜGEN"
+      }
+    ]
+  }
+]
